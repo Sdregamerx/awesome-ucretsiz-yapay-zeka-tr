@@ -1,6 +1,6 @@
 # Ücretsiz Yapay Zeka API'leri, Python Kütüphaneleri ve Otomasyon Araçları
 
-![son güncelleme](https://img.shields.io/badge/son%20g%C3%BCncelleme-2026-11-27-brightgreen) ![test edilen api](https://img.shields.io/badge/çal%C4%B1%C5%9Fan%20API-8%2F8-blue)
+![son güncelleme](https://img.shields.io/badge/son%20g%C3%BCncelleme-2026-12-01-brightgreen) ![test edilen api](https://img.shields.io/badge/çal%C4%B1%C5%9Fan%20API-8%2F8-blue)
 
 Kredi kartı istemeyen yapay zeka servisleri, yeni çıkan Python kütüphaneleri ve açık kaynak otomasyon araçları. Türkçe.
 
@@ -20,14 +20,14 @@ Kredi kartı istemeden kullanabildiğin servisler. Durum sütunu her güncelleme
 
 | Servis | Ne veriyor | Kart ister mi | Durum | Son test |
 |---|---|---|---|---|
-| [Groq](https://api.groq.com) | LLM ve Whisper konuşma tanıma | hayır | ✅ çalışıyor | 2026-11-27 |
-| [Openverse](https://openverse.org) | telifsiz görsel arama | hayır | ✅ çalışıyor | 2026-11-27 |
-| [Pollinations](https://pollinations.ai) | metinden görsel üretme | hayır | ✅ çalışıyor | 2026-11-27 |
-| [PyPI JSON](https://pypi.org) | paket bilgisi | hayır | ✅ çalışıyor | 2026-11-27 |
-| [Wikimedia REST](https://wikimedia.org) | ansiklopedi ve görsel | hayır | ✅ çalışıyor | 2026-11-27 |
-| [Frankfurter](https://frankfurter.dev) | döviz kuru | hayır | ✅ çalışıyor | 2026-11-27 |
-| [Open-Meteo](https://open-meteo.com) | hava durumu | hayır | ✅ çalışıyor | 2026-11-27 |
-| [CoinGecko](https://coingecko.com) | kripto fiyat | hayır | ✅ çalışıyor | 2026-11-27 |
+| [Groq](https://api.groq.com) | LLM ve Whisper konuşma tanıma | hayır | ✅ çalışıyor | 2026-12-01 |
+| [Openverse](https://openverse.org) | telifsiz görsel arama | hayır | ✅ çalışıyor | 2026-12-01 |
+| [Pollinations](https://pollinations.ai) | metinden görsel üretme | hayır | ✅ çalışıyor | 2026-12-01 |
+| [PyPI JSON](https://pypi.org) | paket bilgisi | hayır | ✅ çalışıyor | 2026-12-01 |
+| [Wikimedia REST](https://wikimedia.org) | ansiklopedi ve görsel | hayır | ✅ çalışıyor | 2026-12-01 |
+| [Frankfurter](https://frankfurter.dev) | döviz kuru | hayır | ✅ çalışıyor | 2026-12-01 |
+| [Open-Meteo](https://open-meteo.com) | hava durumu | hayır | ✅ çalışıyor | 2026-12-01 |
+| [CoinGecko](https://coingecko.com) | kripto fiyat | hayır | ✅ çalışıyor | 2026-12-01 |
 
 ## Yeni Python kütüphaneleri
 
@@ -35,6 +35,11 @@ PyPI'da yeni yayınlanan, puanlamayı geçen paketler. Puan; sürüm sayısı, k
 
 | Paket | Sürüm | Ne işe yarar | Puan | Eklendi |
 |---|---|---|---|---|
+| [scipkit](https://pypi.org/project/scipkit/) | 0.2.1 | Scientific perception for language models: unified evaluation, projector loading, and trai | 75 | 2026-12-01 |
+| [mcp-sap-gui](https://pypi.org/project/mcp-sap-gui/) | 0.6.3 | MCP Server for SAP GUI Scripting automation | 85 | 2026-12-01 |
+| [agent-learning-kit](https://pypi.org/project/agent-learning-kit/) | 0.3.8 | Unified Future AGI SDK for agent learning workflows. | 90 | 2026-12-01 |
+| [odoo-addon-fs-storage](https://pypi.org/project/odoo-addon-fs-storage/) | 19.0.1.1.3.5 | Implement the concept of Storage with amazon S3, sftp... | 90 | 2026-12-01 |
+| [axor-backend](https://pypi.org/project/axor-backend/) | 0.7.13 | FastAPI backend: trace ingest, control plane (SSE+POST), replay and provenance API. | 95 | 2026-12-01 |
 | [gridding-py](https://pypi.org/project/gridding-py/) | 1.1.1 | Build geographical grids | 70 | 2026-11-27 |
 | [naturgy-cli](https://pypi.org/project/naturgy-cli/) | 0.1.1 | JSON-first CLI for your own Naturgy España (Omega) account | 70 | 2026-11-27 |
 | [jetstan-ev-software](https://pypi.org/project/jetstan-ev-software/) | 0.1.22 | The vehicle software payload for Jetstan electric vehicles - independently versioned from  | 75 | 2026-11-27 |
@@ -70,11 +75,6 @@ PyPI'da yeni yayınlanan, puanlamayı geçen paketler. Puan; sürüm sayısı, k
 | [pyedautils](https://pypi.org/project/pyedautils/) | 0.0.33 | Python Energy Data Analysis Utilities | 90 | 2026-11-06 |
 | [zernio-sdk](https://pypi.org/project/zernio-sdk/) | 1.4.1581 | The official Python library for the Zernio API | 90 | 2026-11-06 |
 | [late-sdk](https://pypi.org/project/late-sdk/) | 1.4.1581 | The official Python library for the Zernio API | 90 | 2026-11-06 |
-| [copernicus-ems](https://pypi.org/project/copernicus-ems/) | 0.2.0 | Client for Copernicus EMS Rapid Mapping: activations, observation masks, observed flood ex | 75 | 2026-11-03 |
-| [dirigent-contrib](https://pypi.org/project/dirigent-contrib/) | 0.32.0 | Block packs for dirigent that reach outside systems: Chap and the open climate service. | 90 | 2026-11-03 |
-| [sma-autoui](https://pypi.org/project/sma-autoui/) | 1.0.4 | Smart Mobile Automation UI Framework | 90 | 2026-11-03 |
-| [tdd-cli](https://pypi.org/project/tdd-cli/) | 0.18.0 | Ledger-backed TDD process controller for autonomous coding agents | 90 | 2026-11-03 |
-| [tracktales](https://pypi.org/project/tracktales/) | 2026.11.1 | TrackTales: Parse, analyze, and visualize your Apple Health workout data with an interacti | 95 | 2026-11-03 |
 
 ## Açık kaynak otomasyon araçları
 
@@ -82,6 +82,11 @@ Son 30 günde açılmış, yıldız hızı yüksek depolar. Yıldız hızı gün
 
 | Depo | Ne işe yarar | Yıldız | Yıldız/gün | Eklendi |
 |---|---|---|---|---|
+| [phil-haderer/pxc](https://github.com/phil-haderer/pxc) | Generative AI for PhotoCraft: text to image, expand, fill, remove, edit and upsc | 215 | 16.5 | 2026-12-01 |
+| [screedelta61/uvr5-local-ai](https://github.com/screedelta61/uvr5-local-ai) | UVR5, UVR5 Download Free Windows x64, UVR5 Pro Portable Setup Studio Edition, Uv | 226 | 226.0 | 2026-12-01 |
+| [Kirkh805/roop-unleashed-local-ai-x64](https://github.com/Kirkh805/roop-unleashed-local-ai-x64) | Roop Unleashed, Roop Unleashed Windows x64 Portable, Roop Unleashed Local AI Web | 245 | 245.0 | 2026-12-01 |
+| [herongcc/kohya-ss-gui-local-ai-win64](https://github.com/herongcc/kohya-ss-gui-local-ai-win64) | Kohya SS GUI, Kohya SS GUI Windows x64 Portable, Kohya SS GUI Local AI WebUI FP8 | 254 | 254.0 | 2026-12-01 |
+| [drawbridgeoasis19/gpt-sovits-local-ai-x64](https://github.com/drawbridgeoasis19/gpt-sovits-local-ai-x64) | GPT-SoVITS, GPT-SoVITS Download Free Windows x64, GPT-SoVITS Pro Portable Setup  | 297 | 297.0 | 2026-12-01 |
 | [swipt-automation/swipt](https://github.com/swipt-automation/swipt) | The universal iOS automation platform | 595 | 20.5 | 2026-11-27 |
 | [Dodaios/ste80-humanizer](https://github.com/Dodaios/ste80-humanizer) | STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the  | 1163 | 68.4 | 2026-11-27 |
 | [opensetlabs/openset-llm](https://github.com/opensetlabs/openset-llm) | Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible s | 1946 | 149.7 | 2026-11-27 |
@@ -117,11 +122,6 @@ Son 30 günde açılmış, yıldız hızı yüksek depolar. Yıldız hızı gün
 | [N1nEmAn/sapper-v2](https://github.com/N1nEmAn/sapper-v2) | Autonomous pentest legion — AI commander + worker swarm + layered fact-intent gr | 1411 | 235.2 | 2026-11-06 |
 | [dragonwolfshovel/youtube-uploader](https://github.com/dragonwolfshovel/youtube-uploader) | Automated YouTube video uploader with batch processing, thumbnail support, and s | 426 | 426.0 | 2026-11-06 |
 | [HerdBuilderEstimate/roblox-studio-mcp](https://github.com/HerdBuilderEstimate/roblox-studio-mcp) | Model Context Protocol server for Roblox Studio. Connect AI assistants (Claude,  | 427 | 427.0 | 2026-11-06 |
-| [wangzan101/Mika](https://github.com/wangzan101/Mika) | An on-device AI agent for Android that operates apps and the web to get things d | 5802 | 1450.5 | 2026-11-03 |
-| [microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer) | Experience-Driven Black-Box Cost Control for Coding Agents | 4582 | 218.2 | 2026-11-03 |
-| [outcrawlai/scout](https://github.com/outcrawlai/scout) | Scout: the open-source browser agent, by Outcrawl. Mirrored automatically from O | 949 | 45.2 | 2026-11-03 |
-| [modelflare-ai/AnyModelBot](https://github.com/modelflare-ai/AnyModelBot) | 🤖 Open-source, local-first alternative to Grok Bot, OpenAI dots and Claude Duet. | 2019 | 288.4 | 2026-11-03 |
-| [gh9ko8y/graphmemory](https://github.com/gh9ko8y/graphmemory) | Bitemporal AI memory system: six-variable decay, time-graded recall, TTL expiry, | 158 | 52.7 | 2026-11-03 |
 
 ## Nasıl katkı verirsin
 
@@ -131,6 +131,7 @@ Listeden düşmesi gereken bir kayıt görürsen de issue aç. Zaten her güncel
 
 ## Değişiklik günlüğü
 
+- **2026-12-01** — 5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor
 - **2026-11-27** — 5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor
 - **2026-11-24** — 5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor
 - **2026-11-20** — 5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor
@@ -142,7 +143,6 @@ Listeden düşmesi gereken bir kayıt görürsen de issue aç. Zaten her güncel
 - **2026-10-30** — 5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor
 - **2026-10-27** — 5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor
 - **2026-10-23** — 5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor
-- **2026-10-20** — 5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor
 
 ---
 
