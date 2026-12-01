@@ -8,7 +8,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 401,
-   "son_test": "2026-11-27",
+   "son_test": "2026-12-01",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -19,7 +19,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-11-27",
+   "son_test": "2026-12-01",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -30,7 +30,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-11-27",
+   "son_test": "2026-12-01",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -41,7 +41,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-11-27",
+   "son_test": "2026-12-01",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -52,7 +52,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-11-27",
+   "son_test": "2026-12-01",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -63,7 +63,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-11-27",
+   "son_test": "2026-12-01",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -74,7 +74,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-11-27",
+   "son_test": "2026-12-01",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -85,11 +85,86 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-11-27",
+   "son_test": "2026-12-01",
    "ilk_eklendi": "2026-09-09"
   }
  ],
  "kutuphaneler": [
+  {
+   "kaynak": "pypi",
+   "ad": "scipkit",
+   "aciklama": "Scientific perception for language models: unified evaluation, projector loading, and training.",
+   "surum": "0.2.1",
+   "ozet": "Scientific perception for language models: unified evaluation, projector loading, and training.",
+   "surum_sayisi": 2,
+   "depo": "https://github.com/InternLM/Sage-SciPerception/issues",
+   "lisans": "",
+   "adres": "https://pypi.org/project/scipkit/",
+   "puan": 75,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-01"
+  },
+  {
+   "kaynak": "pypi",
+   "ad": "mcp-sap-gui",
+   "aciklama": "MCP Server for SAP GUI Scripting automation",
+   "surum": "0.6.3",
+   "ozet": "MCP Server for SAP GUI Scripting automation",
+   "surum_sayisi": 13,
+   "depo": "https://github.com/kts982/mcp-sap-gui/blob/master/CHANGELOG.md",
+   "lisans": "",
+   "adres": "https://pypi.org/project/mcp-sap-gui/",
+   "puan": 85,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-01"
+  },
+  {
+   "kaynak": "pypi",
+   "ad": "agent-learning-kit",
+   "aciklama": "Unified Future AGI SDK for agent learning workflows.",
+   "surum": "0.3.8",
+   "ozet": "Unified Future AGI SDK for agent learning workflows.",
+   "surum_sayisi": 14,
+   "depo": "https://github.com/future-agi/agent-learning-kit/blob/main/CHANGELOG.md",
+   "lisans": "Apache-2.0",
+   "adres": "https://pypi.org/project/agent-learning-kit/",
+   "puan": 90,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-01"
+  },
+  {
+   "kaynak": "pypi",
+   "ad": "odoo-addon-fs-storage",
+   "aciklama": "Implement the concept of Storage with amazon S3, sftp...",
+   "surum": "19.0.1.1.3.5",
+   "ozet": "Implement the concept of Storage with amazon S3, sftp...",
+   "surum_sayisi": 125,
+   "depo": "https://github.com/OCA/storage",
+   "lisans": "LGPL-3",
+   "adres": "https://pypi.org/project/odoo-addon-fs-storage/",
+   "puan": 90,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-01"
+  },
+  {
+   "kaynak": "pypi",
+   "ad": "axor-backend",
+   "aciklama": "FastAPI backend: trace ingest, control plane (SSE+POST), replay and provenance API.",
+   "surum": "0.7.13",
+   "ozet": "FastAPI backend: trace ingest, control plane (SSE+POST), replay and provenance API.",
+   "surum_sayisi": 22,
+   "depo": "https://github.com/Bucha11/axor-control-plane#readme",
+   "lisans": "Apache-2.0",
+   "adres": "https://pypi.org/project/axor-backend/",
+   "puan": 95,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-01"
+  },
   {
    "kaynak": "pypi",
    "ad": "gridding-py",
@@ -1967,6 +2042,171 @@
   }
  ],
  "araclar": [
+  {
+   "kaynak": "github",
+   "ad": "phil-haderer/pxc",
+   "aciklama": "Generative AI for PhotoCraft: text to image, expand, fill, remove, edit and upscale with local AI models through ComfyUI. Results arrive as new layers. Windows and Linux (tested on Linux Mint).",
+   "yildiz": 215,
+   "yildiz_hizi": 16.5,
+   "dil": "Python",
+   "adres": "https://github.com/phil-haderer/pxc",
+   "konular": [
+    "ai",
+    "ai-art",
+    "comfyui",
+    "flux",
+    "generative-ai",
+    "image-editing",
+    "image-generation",
+    "inpainting",
+    "linux",
+    "local-ai",
+    "outpainting",
+    "photocraft",
+    "plugin",
+    "python",
+    "qwen-image",
+    "stable-diffusion",
+    "text-to-image",
+    "windows"
+   ],
+   "yas_gun": 13,
+   "puan": 100,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-01"
+  },
+  {
+   "kaynak": "github",
+   "ad": "screedelta61/uvr5-local-ai",
+   "aciklama": "UVR5, UVR5 Download Free Windows x64, UVR5 Pro Portable Setup Studio Edition, Uvr5 Local AI",
+   "yildiz": 226,
+   "yildiz_hizi": 226.0,
+   "dil": "Python",
+   "adres": "https://github.com/screedelta61/uvr5-local-ai",
+   "konular": [
+    "ai",
+    "desktop",
+    "download",
+    "free",
+    "local",
+    "portable",
+    "pro",
+    "setup",
+    "studio",
+    "uvr5",
+    "uvr5-local-ai",
+    "windows",
+    "x64"
+   ],
+   "yas_gun": 1,
+   "puan": 100,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-01"
+  },
+  {
+   "kaynak": "github",
+   "ad": "Kirkh805/roop-unleashed-local-ai-x64",
+   "aciklama": "Roop Unleashed, Roop Unleashed Windows x64 Portable, Roop Unleashed Local AI WebUI FP8 CUDA Download, Roop Unleashed Local AI",
+   "yildiz": 245,
+   "yildiz_hizi": 245.0,
+   "dil": "Python",
+   "adres": "https://github.com/Kirkh805/roop-unleashed-local-ai-x64",
+   "konular": [
+    "ai",
+    "comfyui",
+    "cuda",
+    "download",
+    "fp8",
+    "local",
+    "local-ai",
+    "portable",
+    "roop",
+    "roop-unleashed",
+    "roop-unleashed-2026",
+    "roop-unleashed-installer",
+    "roop-unleashed-local-ai",
+    "roop-unleashed-local-ai-x64",
+    "roop-unleashed-portable",
+    "roop-unleashed-setup",
+    "roop-unleashed-windows",
+    "unleashed",
+    "webui",
+    "windows-x64"
+   ],
+   "yas_gun": 1,
+   "puan": 100,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-01"
+  },
+  {
+   "kaynak": "github",
+   "ad": "herongcc/kohya-ss-gui-local-ai-win64",
+   "aciklama": "Kohya SS GUI, Kohya SS GUI Windows x64 Portable, Kohya SS GUI Local AI WebUI FP8 CUDA Download, Kohya SS Gui Local AI",
+   "yildiz": 254,
+   "yildiz_hizi": 254.0,
+   "dil": "Python",
+   "adres": "https://github.com/herongcc/kohya-ss-gui-local-ai-win64",
+   "konular": [
+    "ai",
+    "comfyui",
+    "cuda",
+    "download",
+    "fp8",
+    "gui",
+    "kohya",
+    "kohya-ss",
+    "kohya-ss-2026",
+    "kohya-ss-gui",
+    "kohya-ss-gui-local-ai",
+    "kohya-ss-gui-local-ai-win64",
+    "kohya-ss-portable",
+    "kohya-ss-windows",
+    "local",
+    "local-ai",
+    "portable",
+    "ss",
+    "webui",
+    "windows-x64"
+   ],
+   "yas_gun": 1,
+   "puan": 100,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-01"
+  },
+  {
+   "kaynak": "github",
+   "ad": "drawbridgeoasis19/gpt-sovits-local-ai-x64",
+   "aciklama": "GPT-SoVITS, GPT-SoVITS Download Free Windows x64, GPT-SoVITS Pro Portable Setup Studio Edition, Gpt Sovits Local AI",
+   "yildiz": 297,
+   "yildiz_hizi": 297.0,
+   "dil": "Python",
+   "adres": "https://github.com/drawbridgeoasis19/gpt-sovits-local-ai-x64",
+   "konular": [
+    "ai",
+    "desktop",
+    "download",
+    "free",
+    "gpt",
+    "gpt-sovits-local-ai",
+    "local",
+    "portable",
+    "pro",
+    "setup",
+    "sovits",
+    "studio",
+    "windows",
+    "x64"
+   ],
+   "yas_gun": 1,
+   "puan": 100,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-01"
+  },
   {
    "kaynak": "github",
    "ad": "swipt-automation/swipt",
@@ -5449,6 +5689,10 @@
   }
  ],
  "gunluk": [
+  {
+   "tarih": "2026-12-01",
+   "ozet": "5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor"
+  },
   {
    "tarih": "2026-11-27",
    "ozet": "5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor"
