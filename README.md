@@ -1,6 +1,6 @@
 # Ücretsiz Yapay Zeka API'leri, Python Kütüphaneleri ve Otomasyon Araçları
 
-![son güncelleme](https://img.shields.io/badge/son%20g%C3%BCncelleme-2026-12-01-brightgreen) ![test edilen api](https://img.shields.io/badge/çal%C4%B1%C5%9Fan%20API-8%2F8-blue)
+![son güncelleme](https://img.shields.io/badge/son%20g%C3%BCncelleme-2026-12-04-brightgreen) ![test edilen api](https://img.shields.io/badge/çal%C4%B1%C5%9Fan%20API-8%2F8-blue)
 
 Kredi kartı istemeyen yapay zeka servisleri, yeni çıkan Python kütüphaneleri ve açık kaynak otomasyon araçları. Türkçe.
 
@@ -20,14 +20,14 @@ Kredi kartı istemeden kullanabildiğin servisler. Durum sütunu her güncelleme
 
 | Servis | Ne veriyor | Kart ister mi | Durum | Son test |
 |---|---|---|---|---|
-| [Groq](https://api.groq.com) | LLM ve Whisper konuşma tanıma | hayır | ✅ çalışıyor | 2026-12-01 |
-| [Openverse](https://openverse.org) | telifsiz görsel arama | hayır | ✅ çalışıyor | 2026-12-01 |
-| [Pollinations](https://pollinations.ai) | metinden görsel üretme | hayır | ✅ çalışıyor | 2026-12-01 |
-| [PyPI JSON](https://pypi.org) | paket bilgisi | hayır | ✅ çalışıyor | 2026-12-01 |
-| [Wikimedia REST](https://wikimedia.org) | ansiklopedi ve görsel | hayır | ✅ çalışıyor | 2026-12-01 |
-| [Frankfurter](https://frankfurter.dev) | döviz kuru | hayır | ✅ çalışıyor | 2026-12-01 |
-| [Open-Meteo](https://open-meteo.com) | hava durumu | hayır | ✅ çalışıyor | 2026-12-01 |
-| [CoinGecko](https://coingecko.com) | kripto fiyat | hayır | ✅ çalışıyor | 2026-12-01 |
+| [Groq](https://api.groq.com) | LLM ve Whisper konuşma tanıma | hayır | ✅ çalışıyor | 2026-12-04 |
+| [Openverse](https://openverse.org) | telifsiz görsel arama | hayır | ✅ çalışıyor | 2026-12-04 |
+| [Pollinations](https://pollinations.ai) | metinden görsel üretme | hayır | ✅ çalışıyor | 2026-12-04 |
+| [PyPI JSON](https://pypi.org) | paket bilgisi | hayır | ✅ çalışıyor | 2026-12-04 |
+| [Wikimedia REST](https://wikimedia.org) | ansiklopedi ve görsel | hayır | ✅ çalışıyor | 2026-12-04 |
+| [Frankfurter](https://frankfurter.dev) | döviz kuru | hayır | ✅ çalışıyor | 2026-12-04 |
+| [Open-Meteo](https://open-meteo.com) | hava durumu | hayır | ✅ çalışıyor | 2026-12-04 |
+| [CoinGecko](https://coingecko.com) | kripto fiyat | hayır | ✅ çalışıyor | 2026-12-04 |
 
 ## Yeni Python kütüphaneleri
 
@@ -35,6 +35,11 @@ PyPI'da yeni yayınlanan, puanlamayı geçen paketler. Puan; sürüm sayısı, k
 
 | Paket | Sürüm | Ne işe yarar | Puan | Eklendi |
 |---|---|---|---|---|
+| [korean-docs-mcp](https://pypi.org/project/korean-docs-mcp/) | 0.1.1 | MCP server that lets Claude, Cursor and other agents search local Korean documents (HWP, H | 75 | 2026-12-04 |
+| [langchain-numbers-sg](https://pypi.org/project/langchain-numbers-sg/) | 0.1.1 | LangChain tools for Singapore rates, prices and money rules from Numbers.sg: SORA, T-bills | 75 | 2026-12-04 |
+| [kicad-skill](https://pypi.org/project/kicad-skill/) | 0.1.1 | KiCad 10 boards as code on kicad-cli, without the SWIG bindings: checks, fab and JLCPCB ou | 80 | 2026-12-04 |
+| [ai-change-impact-prototype](https://pypi.org/project/ai-change-impact-prototype/) | 0.4.0 | Local-first change impact analysis and visual reports for RAG applications | 80 | 2026-12-04 |
+| [randonneuring-connect-mcp](https://pypi.org/project/randonneuring-connect-mcp/) | 5.0.5 | Universal MCP tools for randonneuring data - 5 tools work across all sources (LRM, Audax I | 95 | 2026-12-04 |
 | [scipkit](https://pypi.org/project/scipkit/) | 0.2.1 | Scientific perception for language models: unified evaluation, projector loading, and trai | 75 | 2026-12-01 |
 | [mcp-sap-gui](https://pypi.org/project/mcp-sap-gui/) | 0.6.3 | MCP Server for SAP GUI Scripting automation | 85 | 2026-12-01 |
 | [agent-learning-kit](https://pypi.org/project/agent-learning-kit/) | 0.3.8 | Unified Future AGI SDK for agent learning workflows. | 90 | 2026-12-01 |
@@ -70,11 +75,6 @@ PyPI'da yeni yayınlanan, puanlamayı geçen paketler. Puan; sürüm sayısı, k
 | [idtrackerai-CYSM](https://pypi.org/project/idtrackerai-CYSM/) | 6.0.15a0.post2 | A fork of idtracker.ai that accepts animal outlines from an external instance-segmentation | 75 | 2026-11-10 |
 | [conclave-team](https://pypi.org/project/conclave-team/) | 0.1.1 | A managed agent team: one Dean orchestrates many Cardinals on any model, Devils argue back | 75 | 2026-11-10 |
 | [wmill](https://pypi.org/project/wmill/) | 1.865.0 | A client library for accessing Windmill server wrapping the Windmill client API | 80 | 2026-11-10 |
-| [ibm-watsonx-data-intelligence-mcp-server](https://pypi.org/project/ibm-watsonx-data-intelligence-mcp-server/) | 1.7.0 | MCP Server implementation for IBM Data Intelligence | 85 | 2026-11-06 |
-| [dex-python-sdk](https://pypi.org/project/dex-python-sdk/) | 1.35.0 | Python SDK for the Dex workflow engine | 85 | 2026-11-06 |
-| [pyedautils](https://pypi.org/project/pyedautils/) | 0.0.33 | Python Energy Data Analysis Utilities | 90 | 2026-11-06 |
-| [zernio-sdk](https://pypi.org/project/zernio-sdk/) | 1.4.1581 | The official Python library for the Zernio API | 90 | 2026-11-06 |
-| [late-sdk](https://pypi.org/project/late-sdk/) | 1.4.1581 | The official Python library for the Zernio API | 90 | 2026-11-06 |
 
 ## Açık kaynak otomasyon araçları
 
@@ -82,6 +82,11 @@ Son 30 günde açılmış, yıldız hızı yüksek depolar. Yıldız hızı gün
 
 | Depo | Ne işe yarar | Yıldız | Yıldız/gün | Eklendi |
 |---|---|---|---|---|
+| [brunnojob/reporelief](https://github.com/brunnojob/reporelief) | Turn repository maintenance into an actionable plan. Local-first CLI + browser w | 288 | 10.7 | 2026-12-04 |
+| [ysunyang4/Nexus](https://github.com/ysunyang4/Nexus) | A local runtime for AI agents — persistent execution with checkpoints and rollba | 533 | 26.6 | 2026-12-04 |
+| [logitcai/tinybrain](https://github.com/logitcai/tinybrain) | A Chinese-first small language model built from scratch: open 60B-token dataset, | 609 | 29.0 | 2026-12-04 |
+| [mankidev/antialgorithm](https://github.com/mankidev/antialgorithm) | Agent skill that steers the model away from its first, most average pick in crea | 1206 | 60.3 | 2026-12-04 |
+| [sous-labs/songe](https://github.com/sous-labs/songe) | A training engine for your local model, using your idle compute | 1265 | 97.3 | 2026-12-04 |
 | [phil-haderer/pxc](https://github.com/phil-haderer/pxc) | Generative AI for PhotoCraft: text to image, expand, fill, remove, edit and upsc | 215 | 16.5 | 2026-12-01 |
 | [screedelta61/uvr5-local-ai](https://github.com/screedelta61/uvr5-local-ai) | UVR5, UVR5 Download Free Windows x64, UVR5 Pro Portable Setup Studio Edition, Uv | 226 | 226.0 | 2026-12-01 |
 | [Kirkh805/roop-unleashed-local-ai-x64](https://github.com/Kirkh805/roop-unleashed-local-ai-x64) | Roop Unleashed, Roop Unleashed Windows x64 Portable, Roop Unleashed Local AI Web | 245 | 245.0 | 2026-12-01 |
@@ -117,11 +122,6 @@ Son 30 günde açılmış, yıldız hızı yüksek depolar. Yıldız hızı gün
 | [cutetailbud/ff-ruyijs](https://github.com/cutetailbud/ff-ruyijs) | This is a lightweight, headless browser purpose-built for AI agents (such as Cod | 1201 | 100.1 | 2026-11-10 |
 | [KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop) | 让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。 | 4375 | 625.0 | 2026-11-10 |
 | [TIGER-AI-Lab/WebsiteBench](https://github.com/TIGER-AI-Lab/WebsiteBench) | Can AI agents rebuild websites through browser exploration? | 181 | 36.2 | 2026-11-10 |
-| [sahenjp/RustXNG](https://github.com/sahenjp/RustXNG) | Self-hosted metasearch and grounding engine for AI agents, based on SearXNG. Rus | 861 | 45.3 | 2026-11-06 |
-| [heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit](https://github.com/heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit) | AI 跨境电商运营智能体工具箱 · 把运营 SOP 拆成 7 个可复用的 AI Agent 工作流，含 Prompt、模板与真实案例 | 990 | 43.0 | 2026-11-06 |
-| [N1nEmAn/sapper-v2](https://github.com/N1nEmAn/sapper-v2) | Autonomous pentest legion — AI commander + worker swarm + layered fact-intent gr | 1411 | 235.2 | 2026-11-06 |
-| [dragonwolfshovel/youtube-uploader](https://github.com/dragonwolfshovel/youtube-uploader) | Automated YouTube video uploader with batch processing, thumbnail support, and s | 426 | 426.0 | 2026-11-06 |
-| [HerdBuilderEstimate/roblox-studio-mcp](https://github.com/HerdBuilderEstimate/roblox-studio-mcp) | Model Context Protocol server for Roblox Studio. Connect AI assistants (Claude,  | 427 | 427.0 | 2026-11-06 |
 
 ## Nasıl katkı verirsin
 
@@ -131,6 +131,7 @@ Listeden düşmesi gereken bir kayıt görürsen de issue aç. Zaten her güncel
 
 ## Değişiklik günlüğü
 
+- **2026-12-04** — 5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor
 - **2026-12-01** — 5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor
 - **2026-11-27** — 5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor
 - **2026-11-24** — 5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor
@@ -142,7 +143,6 @@ Listeden düşmesi gereken bir kayıt görürsen de issue aç. Zaten her güncel
 - **2026-11-03** — 5 kütüphane, 5 araç eklendi; 7/8 API çalışıyor
 - **2026-10-30** — 5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor
 - **2026-10-27** — 5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor
-- **2026-10-23** — 5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor
 
 ---
 
