@@ -8,7 +8,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 401,
-   "son_test": "2026-12-01",
+   "son_test": "2026-12-04",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -19,7 +19,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-12-01",
+   "son_test": "2026-12-04",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -30,7 +30,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-12-01",
+   "son_test": "2026-12-04",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -41,7 +41,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-12-01",
+   "son_test": "2026-12-04",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -52,7 +52,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-12-01",
+   "son_test": "2026-12-04",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -63,7 +63,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-12-01",
+   "son_test": "2026-12-04",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -74,7 +74,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-12-01",
+   "son_test": "2026-12-04",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -85,11 +85,86 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-12-01",
+   "son_test": "2026-12-04",
    "ilk_eklendi": "2026-09-09"
   }
  ],
  "kutuphaneler": [
+  {
+   "kaynak": "pypi",
+   "ad": "korean-docs-mcp",
+   "aciklama": "MCP server that lets Claude, Cursor and other agents search local Korean documents (HWP, HWPX, Markdown) with morpheme-aware BM25.",
+   "surum": "0.1.1",
+   "ozet": "MCP server that lets Claude, Cursor and other agents search local Korean documents (HWP, HWPX, Markdown) with morpheme-aware BM25.",
+   "surum_sayisi": 2,
+   "depo": "https://github.com/RionHwang0/korean-docs-mcp",
+   "lisans": "",
+   "adres": "https://pypi.org/project/korean-docs-mcp/",
+   "puan": 75,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-04"
+  },
+  {
+   "kaynak": "pypi",
+   "ad": "langchain-numbers-sg",
+   "aciklama": "LangChain tools for Singapore rates, prices and money rules from Numbers.sg: SORA, T-bills, Savings Bonds, COE, CPF, income tax, stamp duty and SGD exchange rates, each with its official source and when it was last read. No API key.",
+   "surum": "0.1.1",
+   "ozet": "LangChain tools for Singapore rates, prices and money rules from Numbers.sg: SORA, T-bills, Savings Bonds, COE, CPF, income tax, stamp duty and SGD exchange rates, each with its official source and when it was last read. No API key.",
+   "surum_sayisi": 2,
+   "depo": "https://github.com/numbers-sg/langchain-numbers-sg/issues",
+   "lisans": "",
+   "adres": "https://pypi.org/project/langchain-numbers-sg/",
+   "puan": 75,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-04"
+  },
+  {
+   "kaynak": "pypi",
+   "ad": "kicad-skill",
+   "aciklama": "KiCad 10 boards as code on kicad-cli, without the SWIG bindings: checks, fab and JLCPCB output, routing and guarded writes, as a CLI, an MCP server and a Claude Code skill",
+   "surum": "0.1.1",
+   "ozet": "KiCad 10 boards as code on kicad-cli, without the SWIG bindings: checks, fab and JLCPCB output, routing and guarded writes, as a CLI, an MCP server and a Claude Code skill",
+   "surum_sayisi": 2,
+   "depo": "https://github.com/bitranox/kicad-skill",
+   "lisans": "MIT",
+   "adres": "https://pypi.org/project/kicad-skill/",
+   "puan": 80,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-04"
+  },
+  {
+   "kaynak": "pypi",
+   "ad": "ai-change-impact-prototype",
+   "aciklama": "Local-first change impact analysis and visual reports for RAG applications",
+   "surum": "0.4.0",
+   "ozet": "Local-first change impact analysis and visual reports for RAG applications",
+   "surum_sayisi": 4,
+   "depo": "https://github.com/Shubham-786/ai-change-impact/issues",
+   "lisans": "MIT",
+   "adres": "https://pypi.org/project/ai-change-impact-prototype/",
+   "puan": 80,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-04"
+  },
+  {
+   "kaynak": "pypi",
+   "ad": "randonneuring-connect-mcp",
+   "aciklama": "Universal MCP tools for randonneuring data - 5 tools work across all sources (LRM, Audax India, Challenge Lepertel)",
+   "surum": "5.0.5",
+   "ozet": "Universal MCP tools for randonneuring data - 5 tools work across all sources (LRM, Audax India, Challenge Lepertel)",
+   "surum_sayisi": 10,
+   "depo": "https://github.com/mprathappandian/randonneuring-platform/blob/main/packages/mcp-server/CHANGELOG.md",
+   "lisans": "MIT",
+   "adres": "https://pypi.org/project/randonneuring-connect-mcp/",
+   "puan": 95,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-04"
+  },
   {
    "kaynak": "pypi",
    "ad": "scipkit",
@@ -2042,6 +2117,136 @@
   }
  ],
  "araclar": [
+  {
+   "kaynak": "github",
+   "ad": "brunnojob/reporelief",
+   "aciklama": "Turn repository maintenance into an actionable plan. Local-first CLI + browser workbench for docs, testing gaps, change impact and CI readiness. Zero dependencies.",
+   "yildiz": 288,
+   "yildiz_hizi": 10.7,
+   "dil": "JavaScript",
+   "adres": "https://github.com/brunnojob/reporelief",
+   "konular": [
+    "automation",
+    "code-review",
+    "developer-tools",
+    "documentation",
+    "github-actions",
+    "github-pages",
+    "javascript",
+    "nodejs",
+    "open-source",
+    "static-analysis",
+    "technical-debt",
+    "testing"
+   ],
+   "yas_gun": 27,
+   "puan": 97,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-04"
+  },
+  {
+   "kaynak": "github",
+   "ad": "ysunyang4/Nexus",
+   "aciklama": "A local runtime for AI agents — persistent execution with checkpoints and rollback for web AI, local LLMs, and MCP clients. Tasks, memory, and checkpoints are stored on your own machine.",
+   "yildiz": 533,
+   "yildiz_hizi": 26.6,
+   "dil": "TypeScript",
+   "adres": "https://github.com/ysunyang4/Nexus",
+   "konular": [
+    "ai-agent",
+    "coding-agents",
+    "desktop-app",
+    "llm",
+    "local-ai",
+    "mcp",
+    "ollama",
+    "tauri",
+    "webagent"
+   ],
+   "yas_gun": 20,
+   "puan": 100,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-04"
+  },
+  {
+   "kaynak": "github",
+   "ad": "logitcai/tinybrain",
+   "aciklama": "A Chinese-first small language model built from scratch: open 60B-token dataset, tokenizer, mHC + Engram + MoE model, pretraining through RL, all in PyTorch. 从零做中文小模型，数据和代码全部开源",
+   "yildiz": 609,
+   "yildiz_hizi": 29.0,
+   "dil": "Python",
+   "adres": "https://github.com/logitcai/tinybrain",
+   "konular": [
+    "chinese",
+    "dataset",
+    "from-scratch",
+    "language-model",
+    "llm",
+    "mixture-of-experts",
+    "muon",
+    "pretraining",
+    "pytorch",
+    "reinforcement-learning"
+   ],
+   "yas_gun": 21,
+   "puan": 100,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-04"
+  },
+  {
+   "kaynak": "github",
+   "ad": "mankidev/antialgorithm",
+   "aciklama": "Agent skill that steers the model away from its first, most average pick in creative work: names, ideas, logo, posters, UI.",
+   "yildiz": 1206,
+   "yildiz_hizi": 60.3,
+   "dil": "Python",
+   "adres": "https://github.com/mankidev/antialgorithm",
+   "konular": [
+    "agent-skills",
+    "claude-code",
+    "claude-code-plugin",
+    "claude-skills",
+    "codex",
+    "creative-writing",
+    "creativity",
+    "design",
+    "llm",
+    "naming",
+    "svg",
+    "ui-design"
+   ],
+   "yas_gun": 20,
+   "puan": 100,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-04"
+  },
+  {
+   "kaynak": "github",
+   "ad": "sous-labs/songe",
+   "aciklama": "A training engine for your local model, using your idle compute",
+   "yildiz": 1265,
+   "yildiz_hizi": 97.3,
+   "dil": "Python",
+   "adres": "https://github.com/sous-labs/songe",
+   "konular": [
+    "coding-agents",
+    "distillation",
+    "fine-tuning",
+    "llm",
+    "local-llm",
+    "lora",
+    "mlx"
+   ],
+   "yas_gun": 13,
+   "puan": 100,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-04"
+  },
   {
    "kaynak": "github",
    "ad": "phil-haderer/pxc",
@@ -5689,6 +5894,10 @@
   }
  ],
  "gunluk": [
+  {
+   "tarih": "2026-12-04",
+   "ozet": "5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor"
+  },
   {
    "tarih": "2026-12-01",
    "ozet": "5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor"
