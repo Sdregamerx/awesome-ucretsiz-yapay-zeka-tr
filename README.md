@@ -1,6 +1,6 @@
 # Ücretsiz Yapay Zeka API'leri, Python Kütüphaneleri ve Otomasyon Araçları
 
-![son güncelleme](https://img.shields.io/badge/son%20g%C3%BCncelleme-2026-12-04-brightgreen) ![test edilen api](https://img.shields.io/badge/çal%C4%B1%C5%9Fan%20API-8%2F8-blue)
+![son güncelleme](https://img.shields.io/badge/son%20g%C3%BCncelleme-2026-12-08-brightgreen) ![test edilen api](https://img.shields.io/badge/çal%C4%B1%C5%9Fan%20API-8%2F8-blue)
 
 Kredi kartı istemeyen yapay zeka servisleri, yeni çıkan Python kütüphaneleri ve açık kaynak otomasyon araçları. Türkçe.
 
@@ -20,14 +20,14 @@ Kredi kartı istemeden kullanabildiğin servisler. Durum sütunu her güncelleme
 
 | Servis | Ne veriyor | Kart ister mi | Durum | Son test |
 |---|---|---|---|---|
-| [Groq](https://api.groq.com) | LLM ve Whisper konuşma tanıma | hayır | ✅ çalışıyor | 2026-12-04 |
-| [Openverse](https://openverse.org) | telifsiz görsel arama | hayır | ✅ çalışıyor | 2026-12-04 |
-| [Pollinations](https://pollinations.ai) | metinden görsel üretme | hayır | ✅ çalışıyor | 2026-12-04 |
-| [PyPI JSON](https://pypi.org) | paket bilgisi | hayır | ✅ çalışıyor | 2026-12-04 |
-| [Wikimedia REST](https://wikimedia.org) | ansiklopedi ve görsel | hayır | ✅ çalışıyor | 2026-12-04 |
-| [Frankfurter](https://frankfurter.dev) | döviz kuru | hayır | ✅ çalışıyor | 2026-12-04 |
-| [Open-Meteo](https://open-meteo.com) | hava durumu | hayır | ✅ çalışıyor | 2026-12-04 |
-| [CoinGecko](https://coingecko.com) | kripto fiyat | hayır | ✅ çalışıyor | 2026-12-04 |
+| [Groq](https://api.groq.com) | LLM ve Whisper konuşma tanıma | hayır | ✅ çalışıyor | 2026-12-08 |
+| [Openverse](https://openverse.org) | telifsiz görsel arama | hayır | ✅ çalışıyor | 2026-12-08 |
+| [Pollinations](https://pollinations.ai) | metinden görsel üretme | hayır | ✅ çalışıyor | 2026-12-08 |
+| [PyPI JSON](https://pypi.org) | paket bilgisi | hayır | ✅ çalışıyor | 2026-12-08 |
+| [Wikimedia REST](https://wikimedia.org) | ansiklopedi ve görsel | hayır | ✅ çalışıyor | 2026-12-08 |
+| [Frankfurter](https://frankfurter.dev) | döviz kuru | hayır | ✅ çalışıyor | 2026-12-08 |
+| [Open-Meteo](https://open-meteo.com) | hava durumu | hayır | ✅ çalışıyor | 2026-12-08 |
+| [CoinGecko](https://coingecko.com) | kripto fiyat | hayır | ✅ çalışıyor | 2026-12-08 |
 
 ## Yeni Python kütüphaneleri
 
@@ -35,6 +35,11 @@ PyPI'da yeni yayınlanan, puanlamayı geçen paketler. Puan; sürüm sayısı, k
 
 | Paket | Sürüm | Ne işe yarar | Puan | Eklendi |
 |---|---|---|---|---|
+| [unisupermimic](https://pypi.org/project/unisupermimic/) | 0.1.4 | SuperMimic as a library: one differentiable world model, trained on any task that provides | 90 | 2026-12-08 |
+| [runsealtech](https://pypi.org/project/runsealtech/) | 0.3.1 | Runseal: the receipt native sandbox for AI agents. Every run returns a verifiable AER-1 re | 90 | 2026-12-08 |
+| [ptb-sdk](https://pypi.org/project/ptb-sdk/) | 0.2.6 | Official Python SDK for the PTB Public API: Indonesia Stock Exchange (IDX/BEI) data & anal | 90 | 2026-12-08 |
+| [datacron](https://pypi.org/project/datacron/) | 2026.1208.0 | Local-first MCP server that exposes a Markdown vault through MCP. | 90 | 2026-12-08 |
+| [nekomata](https://pypi.org/project/nekomata/) | 1.10.4 | Package to extract, visualize, convert and study interactions from database into executabl | 95 | 2026-12-08 |
 | [korean-docs-mcp](https://pypi.org/project/korean-docs-mcp/) | 0.1.1 | MCP server that lets Claude, Cursor and other agents search local Korean documents (HWP, H | 75 | 2026-12-04 |
 | [langchain-numbers-sg](https://pypi.org/project/langchain-numbers-sg/) | 0.1.1 | LangChain tools for Singapore rates, prices and money rules from Numbers.sg: SORA, T-bills | 75 | 2026-12-04 |
 | [kicad-skill](https://pypi.org/project/kicad-skill/) | 0.1.1 | KiCad 10 boards as code on kicad-cli, without the SWIG bindings: checks, fab and JLCPCB ou | 80 | 2026-12-04 |
@@ -70,11 +75,6 @@ PyPI'da yeni yayınlanan, puanlamayı geçen paketler. Puan; sürüm sayısı, k
 | [scrapely-python](https://pypi.org/project/scrapely-python/) | 0.1.48 | Scrapely Python SDK - A toolkit for building Actors on the Scrapely platform | 90 | 2026-11-13 |
 | [llm-council-core](https://pypi.org/project/llm-council-core/) | 0.53.1 | Multi-LLM council system with peer review and synthesis | 90 | 2026-11-13 |
 | [setuptools-git-versioning](https://pypi.org/project/setuptools-git-versioning/) | 3.2.2 | Use git repo data for building a version number according to PEP-440 | 95 | 2026-11-13 |
-| [interloper-api](https://pypi.org/project/interloper-api/) | 0.129.0 | Interloper FastAPI routes | 70 | 2026-11-10 |
-| [windmill-api](https://pypi.org/project/windmill-api/) | 1.865.0 | A client library for accessing Windmill API | 75 | 2026-11-10 |
-| [idtrackerai-CYSM](https://pypi.org/project/idtrackerai-CYSM/) | 6.0.15a0.post2 | A fork of idtracker.ai that accepts animal outlines from an external instance-segmentation | 75 | 2026-11-10 |
-| [conclave-team](https://pypi.org/project/conclave-team/) | 0.1.1 | A managed agent team: one Dean orchestrates many Cardinals on any model, Devils argue back | 75 | 2026-11-10 |
-| [wmill](https://pypi.org/project/wmill/) | 1.865.0 | A client library for accessing Windmill server wrapping the Windmill client API | 80 | 2026-11-10 |
 
 ## Açık kaynak otomasyon araçları
 
@@ -82,6 +82,11 @@ Son 30 günde açılmış, yıldız hızı yüksek depolar. Yıldız hızı gün
 
 | Depo | Ne işe yarar | Yıldız | Yıldız/gün | Eklendi |
 |---|---|---|---|---|
+| [brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning](https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning) | Biosignal-guided reinforcement learning for LLM agents: offline organoid neural  | 747 | 53.4 | 2026-12-08 |
+| [weavon/weavon](https://github.com/weavon/weavon) | Drop-in Pandoc 3.14 replacement in safe Rust. 56 input and 83 output formats, Lu | 906 | 32.4 | 2026-12-08 |
+| [theoperatorlogs/operator-clipper](https://github.com/theoperatorlogs/operator-clipper) | Live and past stream clipper: finds the moments, judges them with Claude, posts  | 106 | 11.8 | 2026-12-08 |
+| [piomin/ai-software-factory](https://github.com/piomin/ai-software-factory) | AI Software Factory running on Kubernetes / OpenShift with Tekton and vLLM | 283 | 14.9 | 2026-12-08 |
+| [haziqahmedqasmi/PeakCut](https://github.com/haziqahmedqasmi/PeakCut) | AI clipping for long videos and live streams: captioned 9:16 clips for Shorts, R | 2267 | 94.5 | 2026-12-08 |
 | [brunnojob/reporelief](https://github.com/brunnojob/reporelief) | Turn repository maintenance into an actionable plan. Local-first CLI + browser w | 288 | 10.7 | 2026-12-04 |
 | [ysunyang4/Nexus](https://github.com/ysunyang4/Nexus) | A local runtime for AI agents — persistent execution with checkpoints and rollba | 533 | 26.6 | 2026-12-04 |
 | [logitcai/tinybrain](https://github.com/logitcai/tinybrain) | A Chinese-first small language model built from scratch: open 60B-token dataset, | 609 | 29.0 | 2026-12-04 |
@@ -117,11 +122,6 @@ Son 30 günde açılmış, yıldız hızı yüksek depolar. Yıldız hızı gün
 | [agentes-chat/agentes-chat](https://github.com/agentes-chat/agentes-chat) | Open-source, self-hosted Slack alternative where your team and AI agents work to | 1255 | 313.8 | 2026-11-13 |
 | [RunanywhereAI/trnrt](https://github.com/RunanywhereAI/trnrt) | The open LLM inference engine for AWS Trainium: NKI megakernels, 1M-token contex | 1574 | 121.1 | 2026-11-13 |
 | [professorsolderin/project-lighthouse](https://github.com/professorsolderin/project-lighthouse) | Project Lighthouse — shining AI on the pages history never read: transcriptions, | 81 | 27.0 | 2026-11-13 |
-| [AbhramJohn/instagram-engagement-bot](https://github.com/AbhramJohn/instagram-engagement-bot) | Community-driven Instagram Liker Bot with advanced automation for desktop | 482 | 160.7 | 2026-11-10 |
-| [JosssphZhou/poki](https://github.com/JosssphZhou/poki) | Let AI agents operate a real iPhone. Local MCP server and agent, no jailbreak, n | 847 | 211.8 | 2026-11-10 |
-| [cutetailbud/ff-ruyijs](https://github.com/cutetailbud/ff-ruyijs) | This is a lightweight, headless browser purpose-built for AI agents (such as Cod | 1201 | 100.1 | 2026-11-10 |
-| [KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop) | 让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。 | 4375 | 625.0 | 2026-11-10 |
-| [TIGER-AI-Lab/WebsiteBench](https://github.com/TIGER-AI-Lab/WebsiteBench) | Can AI agents rebuild websites through browser exploration? | 181 | 36.2 | 2026-11-10 |
 
 ## Nasıl katkı verirsin
 
@@ -131,6 +131,7 @@ Listeden düşmesi gereken bir kayıt görürsen de issue aç. Zaten her güncel
 
 ## Değişiklik günlüğü
 
+- **2026-12-08** — 5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor
 - **2026-12-04** — 5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor
 - **2026-12-01** — 5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor
 - **2026-11-27** — 5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor
@@ -142,7 +143,6 @@ Listeden düşmesi gereken bir kayıt görürsen de issue aç. Zaten her güncel
 - **2026-11-06** — 5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor
 - **2026-11-03** — 5 kütüphane, 5 araç eklendi; 7/8 API çalışıyor
 - **2026-10-30** — 5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor
-- **2026-10-27** — 5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor
 
 ---
 
