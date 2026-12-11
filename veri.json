@@ -8,7 +8,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 401,
-   "son_test": "2026-12-08",
+   "son_test": "2026-12-11",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -19,7 +19,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-12-08",
+   "son_test": "2026-12-11",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -30,7 +30,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-12-08",
+   "son_test": "2026-12-11",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -41,7 +41,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-12-08",
+   "son_test": "2026-12-11",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -52,7 +52,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-12-08",
+   "son_test": "2026-12-11",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -63,7 +63,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-12-08",
+   "son_test": "2026-12-11",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -74,7 +74,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-12-08",
+   "son_test": "2026-12-11",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -85,11 +85,86 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-12-08",
+   "son_test": "2026-12-11",
    "ilk_eklendi": "2026-09-09"
   }
  ],
  "kutuphaneler": [
+  {
+   "kaynak": "pypi",
+   "ad": "spatialist",
+   "aciklama": "a Python module for spatial data handling",
+   "surum": "0.20.3",
+   "ozet": "a Python module for spatial data handling",
+   "surum_sayisi": 42,
+   "depo": "https://github.com/johntruckenbrodt/spatialist",
+   "lisans": "# Copyright (c) 2015-2026, John Truckenb",
+   "adres": "https://pypi.org/project/spatialist/",
+   "puan": 90,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-11"
+  },
+  {
+   "kaynak": "pypi",
+   "ad": "picsart-ai-sdk",
+   "aciklama": "Python SDK for 100+ AI models — image, video, audio, and text generation with Picsart (parity with @picsart/ai-sdk)",
+   "surum": "0.42.0",
+   "ozet": "Python SDK for 100+ AI models — image, video, audio, and text generation with Picsart (parity with @picsart/ai-sdk)",
+   "surum_sayisi": 41,
+   "depo": "https://github.com/Picsart/ai-sdk-python",
+   "lisans": "",
+   "adres": "https://pypi.org/project/picsart-ai-sdk/",
+   "puan": 90,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-11"
+  },
+  {
+   "kaynak": "pypi",
+   "ad": "avibe-os",
+   "aciklama": "The local-first Agent OS: desktop apps for Mac and Windows, an iPhone app, and a command line for Linux",
+   "surum": "3.2.12",
+   "ozet": "The local-first Agent OS: desktop apps for Mac and Windows, an iPhone app, and a command line for Linux",
+   "surum_sayisi": 34,
+   "depo": "https://github.com/avibe-bot/avibe/issues",
+   "lisans": "",
+   "adres": "https://pypi.org/project/avibe-os/",
+   "puan": 90,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-11"
+  },
+  {
+   "kaynak": "pypi",
+   "ad": "codat-lending",
+   "aciklama": "Make credit decisions backed by enhanced financials, metrics, reports, and data integrity features.",
+   "surum": "13.0.0",
+   "ozet": "Make credit decisions backed by enhanced financials, metrics, reports, and data integrity features.",
+   "surum_sayisi": 25,
+   "depo": "https://github.com/codatio/client-sdk-python.git",
+   "lisans": "",
+   "adres": "https://pypi.org/project/codat-lending/",
+   "puan": 90,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-11"
+  },
+  {
+   "kaynak": "pypi",
+   "ad": "mayatk",
+   "aciklama": "Python toolkit for Autodesk Maya: modeling, UV, materials, animation, rigging, lighting and scene-export utilities.",
+   "surum": "0.39.3",
+   "ozet": "Python toolkit for Autodesk Maya: modeling, UV, materials, animation, rigging, lighting and scene-export utilities.",
+   "surum_sayisi": 290,
+   "depo": "https://github.com/m3trik/mayatk/blob/main/CHANGELOG.md",
+   "lisans": "",
+   "adres": "https://pypi.org/project/mayatk/",
+   "puan": 90,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-11"
+  },
   {
    "kaynak": "pypi",
    "ad": "unisupermimic",
@@ -2192,6 +2267,153 @@
   }
  ],
  "araclar": [
+  {
+   "kaynak": "github",
+   "ad": "d3xvn/pawn",
+   "aciklama": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
+   "yildiz": 361,
+   "yildiz_hizi": 90.2,
+   "dil": "Python",
+   "adres": "https://github.com/d3xvn/pawn",
+   "konular": [
+    "ai",
+    "chess",
+    "chess-engine",
+    "llm",
+    "transformers"
+   ],
+   "yas_gun": 4,
+   "puan": 90,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-11"
+  },
+  {
+   "kaynak": "github",
+   "ad": "EL4CTEO/rust-blender-mcp",
+   "aciklama": "Blender MCP, in Rust. 20x faster tool calls.",
+   "yildiz": 1239,
+   "yildiz_hizi": 177.0,
+   "dil": "Rust",
+   "adres": "https://github.com/EL4CTEO/rust-blender-mcp",
+   "konular": [
+    "3d",
+    "3d-modeling",
+    "ai-agents",
+    "blender",
+    "blender-addon",
+    "claude",
+    "claude-code",
+    "gamedev",
+    "llm",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "pyo3",
+    "rendering",
+    "rust"
+   ],
+   "yas_gun": 7,
+   "puan": 95,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-11"
+  },
+  {
+   "kaynak": "github",
+   "ad": "51bodila/all-uncensored-ai",
+   "aciklama": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+   "yildiz": 2860,
+   "yildiz_hizi": 2860.0,
+   "dil": "Python",
+   "adres": "https://github.com/51bodila/all-uncensored-ai",
+   "konular": [
+    "abliterated",
+    "cli",
+    "gguf",
+    "llm",
+    "local-ai",
+    "local-llm",
+    "offline-ai",
+    "ollama",
+    "privacy",
+    "python",
+    "self-hosted",
+    "uncensored",
+    "uncensored-ai"
+   ],
+   "yas_gun": 1,
+   "puan": 100,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-11"
+  },
+  {
+   "kaynak": "github",
+   "ad": "erkamyaman/sleepytoken",
+   "aciklama": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+   "yildiz": 770,
+   "yildiz_hizi": 385.0,
+   "dil": "Rust",
+   "adres": "https://github.com/erkamyaman/sleepytoken",
+   "konular": [
+    "ai",
+    "ai-agents",
+    "automation",
+    "claude-code",
+    "cli",
+    "codex",
+    "coding-agents",
+    "gemini-cli",
+    "grok",
+    "llm",
+    "overnight",
+    "productivity",
+    "rust",
+    "tokens"
+   ],
+   "yas_gun": 2,
+   "puan": 100,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-11"
+  },
+  {
+   "kaynak": "github",
+   "ad": "Horace-Maxwell/factpack",
+   "aciklama": "📰 Your personal daily news briefing agent. Reads 400+ sources overnight and sends one short, checked brief with links to your chat. Self-hosted, <$1/day. | 个人每日新闻简报助手",
+   "yildiz": 123,
+   "yildiz_hizi": 12.3,
+   "dil": "Python",
+   "adres": "https://github.com/Horace-Maxwell/factpack",
+   "konular": [
+    "agent-skills",
+    "ai",
+    "ai-agent",
+    "ai-news",
+    "briefing",
+    "claude-code",
+    "daily-digest",
+    "deepseek",
+    "discord-bot",
+    "fact-checking",
+    "llm",
+    "news",
+    "news-aggregator",
+    "personal-assistant",
+    "python",
+    "rss",
+    "rsshub",
+    "self-hosted",
+    "telegram-bot",
+    "whatsapp-bot"
+   ],
+   "yas_gun": 10,
+   "puan": 100,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-11"
+  },
   {
    "kaynak": "github",
    "ad": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
@@ -6114,6 +6336,10 @@
   }
  ],
  "gunluk": [
+  {
+   "tarih": "2026-12-11",
+   "ozet": "5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor"
+  },
   {
    "tarih": "2026-12-08",
    "ozet": "5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor"
