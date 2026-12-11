@@ -1,6 +1,6 @@
 # Ücretsiz Yapay Zeka API'leri, Python Kütüphaneleri ve Otomasyon Araçları
 
-![son güncelleme](https://img.shields.io/badge/son%20g%C3%BCncelleme-2026-12-08-brightgreen) ![test edilen api](https://img.shields.io/badge/çal%C4%B1%C5%9Fan%20API-8%2F8-blue)
+![son güncelleme](https://img.shields.io/badge/son%20g%C3%BCncelleme-2026-12-11-brightgreen) ![test edilen api](https://img.shields.io/badge/çal%C4%B1%C5%9Fan%20API-8%2F8-blue)
 
 Kredi kartı istemeyen yapay zeka servisleri, yeni çıkan Python kütüphaneleri ve açık kaynak otomasyon araçları. Türkçe.
 
@@ -20,14 +20,14 @@ Kredi kartı istemeden kullanabildiğin servisler. Durum sütunu her güncelleme
 
 | Servis | Ne veriyor | Kart ister mi | Durum | Son test |
 |---|---|---|---|---|
-| [Groq](https://api.groq.com) | LLM ve Whisper konuşma tanıma | hayır | ✅ çalışıyor | 2026-12-08 |
-| [Openverse](https://openverse.org) | telifsiz görsel arama | hayır | ✅ çalışıyor | 2026-12-08 |
-| [Pollinations](https://pollinations.ai) | metinden görsel üretme | hayır | ✅ çalışıyor | 2026-12-08 |
-| [PyPI JSON](https://pypi.org) | paket bilgisi | hayır | ✅ çalışıyor | 2026-12-08 |
-| [Wikimedia REST](https://wikimedia.org) | ansiklopedi ve görsel | hayır | ✅ çalışıyor | 2026-12-08 |
-| [Frankfurter](https://frankfurter.dev) | döviz kuru | hayır | ✅ çalışıyor | 2026-12-08 |
-| [Open-Meteo](https://open-meteo.com) | hava durumu | hayır | ✅ çalışıyor | 2026-12-08 |
-| [CoinGecko](https://coingecko.com) | kripto fiyat | hayır | ✅ çalışıyor | 2026-12-08 |
+| [Groq](https://api.groq.com) | LLM ve Whisper konuşma tanıma | hayır | ✅ çalışıyor | 2026-12-11 |
+| [Openverse](https://openverse.org) | telifsiz görsel arama | hayır | ✅ çalışıyor | 2026-12-11 |
+| [Pollinations](https://pollinations.ai) | metinden görsel üretme | hayır | ✅ çalışıyor | 2026-12-11 |
+| [PyPI JSON](https://pypi.org) | paket bilgisi | hayır | ✅ çalışıyor | 2026-12-11 |
+| [Wikimedia REST](https://wikimedia.org) | ansiklopedi ve görsel | hayır | ✅ çalışıyor | 2026-12-11 |
+| [Frankfurter](https://frankfurter.dev) | döviz kuru | hayır | ✅ çalışıyor | 2026-12-11 |
+| [Open-Meteo](https://open-meteo.com) | hava durumu | hayır | ✅ çalışıyor | 2026-12-11 |
+| [CoinGecko](https://coingecko.com) | kripto fiyat | hayır | ✅ çalışıyor | 2026-12-11 |
 
 ## Yeni Python kütüphaneleri
 
@@ -35,6 +35,11 @@ PyPI'da yeni yayınlanan, puanlamayı geçen paketler. Puan; sürüm sayısı, k
 
 | Paket | Sürüm | Ne işe yarar | Puan | Eklendi |
 |---|---|---|---|---|
+| [spatialist](https://pypi.org/project/spatialist/) | 0.20.3 | a Python module for spatial data handling | 90 | 2026-12-11 |
+| [picsart-ai-sdk](https://pypi.org/project/picsart-ai-sdk/) | 0.42.0 | Python SDK for 100+ AI models — image, video, audio, and text generation with Picsart (par | 90 | 2026-12-11 |
+| [avibe-os](https://pypi.org/project/avibe-os/) | 3.2.12 | The local-first Agent OS: desktop apps for Mac and Windows, an iPhone app, and a command l | 90 | 2026-12-11 |
+| [codat-lending](https://pypi.org/project/codat-lending/) | 13.0.0 | Make credit decisions backed by enhanced financials, metrics, reports, and data integrity  | 90 | 2026-12-11 |
+| [mayatk](https://pypi.org/project/mayatk/) | 0.39.3 | Python toolkit for Autodesk Maya: modeling, UV, materials, animation, rigging, lighting an | 90 | 2026-12-11 |
 | [unisupermimic](https://pypi.org/project/unisupermimic/) | 0.1.4 | SuperMimic as a library: one differentiable world model, trained on any task that provides | 90 | 2026-12-08 |
 | [runsealtech](https://pypi.org/project/runsealtech/) | 0.3.1 | Runseal: the receipt native sandbox for AI agents. Every run returns a verifiable AER-1 re | 90 | 2026-12-08 |
 | [ptb-sdk](https://pypi.org/project/ptb-sdk/) | 0.2.6 | Official Python SDK for the PTB Public API: Indonesia Stock Exchange (IDX/BEI) data & anal | 90 | 2026-12-08 |
@@ -70,11 +75,6 @@ PyPI'da yeni yayınlanan, puanlamayı geçen paketler. Puan; sürüm sayısı, k
 | [kaizo-hf](https://pypi.org/project/kaizo-hf/) | 0.2.4 | Hugging Face plugin for kaizo | 85 | 2026-11-17 |
 | [homematicip](https://pypi.org/project/homematicip/) | 2.23.1 | An API for the homematicip cloud | 90 | 2026-11-17 |
 | [qcdata](https://pypi.org/project/qcdata/) | 0.23.1 | Beautiful and user friendly data structures for quantum chemistry. | 95 | 2026-11-17 |
-| [dataiku-scoring](https://pypi.org/project/dataiku-scoring/) | 15.2.1 | Dataiku ML Scoring Python library | 75 | 2026-11-13 |
-| [openrouter](https://pypi.org/project/openrouter/) | 1.3.175 | Official Python Client SDK for OpenRouter. | 90 | 2026-11-13 |
-| [scrapely-python](https://pypi.org/project/scrapely-python/) | 0.1.48 | Scrapely Python SDK - A toolkit for building Actors on the Scrapely platform | 90 | 2026-11-13 |
-| [llm-council-core](https://pypi.org/project/llm-council-core/) | 0.53.1 | Multi-LLM council system with peer review and synthesis | 90 | 2026-11-13 |
-| [setuptools-git-versioning](https://pypi.org/project/setuptools-git-versioning/) | 3.2.2 | Use git repo data for building a version number according to PEP-440 | 95 | 2026-11-13 |
 
 ## Açık kaynak otomasyon araçları
 
@@ -82,6 +82,11 @@ Son 30 günde açılmış, yıldız hızı yüksek depolar. Yıldız hızı gün
 
 | Depo | Ne işe yarar | Yıldız | Yıldız/gün | Eklendi |
 |---|---|---|---|---|
+| [d3xvn/pawn](https://github.com/d3xvn/pawn) | A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind | 361 | 90.2 | 2026-12-11 |
+| [EL4CTEO/rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp) | Blender MCP, in Rust. 20x faster tool calls. | 1239 | 177.0 | 2026-12-11 |
+| [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | Your own uncensored AI on your computer or phone. One command checks your device | 2860 | 2860.0 | 2026-12-11 |
+| [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | Spends your leftover AI tokens while you sleep, turning the ideas in your notes  | 770 | 385.0 | 2026-12-11 |
+| [Horace-Maxwell/factpack](https://github.com/Horace-Maxwell/factpack) | 📰 Your personal daily news briefing agent. Reads 400+ sources overnight and send | 123 | 12.3 | 2026-12-11 |
 | [brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning](https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning) | Biosignal-guided reinforcement learning for LLM agents: offline organoid neural  | 747 | 53.4 | 2026-12-08 |
 | [weavon/weavon](https://github.com/weavon/weavon) | Drop-in Pandoc 3.14 replacement in safe Rust. 56 input and 83 output formats, Lu | 906 | 32.4 | 2026-12-08 |
 | [theoperatorlogs/operator-clipper](https://github.com/theoperatorlogs/operator-clipper) | Live and past stream clipper: finds the moments, judges them with Claude, posts  | 106 | 11.8 | 2026-12-08 |
@@ -117,11 +122,6 @@ Son 30 günde açılmış, yıldız hızı yüksek depolar. Yıldız hızı gün
 | [Kolg123/ai-manus](https://github.com/Kolg123/ai-manus) | AI Manus is a general-purpose AI Agent system that supports running various tool | 152 | 15.2 | 2026-11-17 |
 | [quyetcao/ai-manus](https://github.com/quyetcao/ai-manus) | AI Manus is a general-purpose AI Agent system that supports running various tool | 154 | 15.4 | 2026-11-17 |
 | [Abdul-Rehman7826/ai-manus](https://github.com/Abdul-Rehman7826/ai-manus) | AI Manus is a general-purpose AI Agent system that supports running various tool | 156 | 15.6 | 2026-11-17 |
-| [SAOS-3624/dsh-see-now](https://github.com/SAOS-3624/dsh-see-now) | 让 AI 实时看见你的屏幕：按变化量筛选帧、多帧拼进一张图，静止画面几乎不花 token | 616 | 56.0 | 2026-11-13 |
-| [8hjkkwikl8/ai-portfolio](https://github.com/8hjkkwikl8/ai-portfolio) | 三个可运行的 AI 工程项目：可追溯 RAG、提示词评测与受守护的 NL2SQL 分析 | 100 | 50.0 | 2026-11-13 |
-| [agentes-chat/agentes-chat](https://github.com/agentes-chat/agentes-chat) | Open-source, self-hosted Slack alternative where your team and AI agents work to | 1255 | 313.8 | 2026-11-13 |
-| [RunanywhereAI/trnrt](https://github.com/RunanywhereAI/trnrt) | The open LLM inference engine for AWS Trainium: NKI megakernels, 1M-token contex | 1574 | 121.1 | 2026-11-13 |
-| [professorsolderin/project-lighthouse](https://github.com/professorsolderin/project-lighthouse) | Project Lighthouse — shining AI on the pages history never read: transcriptions, | 81 | 27.0 | 2026-11-13 |
 
 ## Nasıl katkı verirsin
 
@@ -131,6 +131,7 @@ Listeden düşmesi gereken bir kayıt görürsen de issue aç. Zaten her güncel
 
 ## Değişiklik günlüğü
 
+- **2026-12-11** — 5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor
 - **2026-12-08** — 5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor
 - **2026-12-04** — 5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor
 - **2026-12-01** — 5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor
@@ -142,7 +143,6 @@ Listeden düşmesi gereken bir kayıt görürsen de issue aç. Zaten her güncel
 - **2026-11-10** — 5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor
 - **2026-11-06** — 5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor
 - **2026-11-03** — 5 kütüphane, 5 araç eklendi; 7/8 API çalışıyor
-- **2026-10-30** — 5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor
 
 ---
 
