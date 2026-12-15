@@ -8,7 +8,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 401,
-   "son_test": "2026-12-11",
+   "son_test": "2026-12-15",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -19,7 +19,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-12-11",
+   "son_test": "2026-12-15",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -30,7 +30,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-12-11",
+   "son_test": "2026-12-15",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -41,7 +41,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-12-11",
+   "son_test": "2026-12-15",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -52,7 +52,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-12-11",
+   "son_test": "2026-12-15",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -63,7 +63,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-12-11",
+   "son_test": "2026-12-15",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -74,7 +74,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-12-11",
+   "son_test": "2026-12-15",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -85,11 +85,86 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-12-11",
+   "son_test": "2026-12-15",
    "ilk_eklendi": "2026-09-09"
   }
  ],
  "kutuphaneler": [
+  {
+   "kaynak": "pypi",
+   "ad": "anchordoc",
+   "aciklama": "Structured long-PDF retrieval, cross-page evidence localization, quote verification, and auditable numerical recomputation for AI agents.",
+   "surum": "0.11.0",
+   "ozet": "Structured long-PDF retrieval, cross-page evidence localization, quote verification, and auditable numerical recomputation for AI agents.",
+   "surum_sayisi": 4,
+   "depo": "https://github.com/ryanvii/AnchorDoc",
+   "lisans": "",
+   "adres": "https://pypi.org/project/anchordoc/",
+   "puan": 75,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-15"
+  },
+  {
+   "kaynak": "pypi",
+   "ad": "botsting",
+   "aciklama": "Evidence-first security testing for LLM applications: report what was proven, not what looked bad.",
+   "surum": "0.0.7",
+   "ozet": "Evidence-first security testing for LLM applications: report what was proven, not what looked bad.",
+   "surum_sayisi": 4,
+   "depo": "https://github.com/botsting/botsting/blob/main/CHANGELOG.md",
+   "lisans": "",
+   "adres": "https://pypi.org/project/botsting/",
+   "puan": 75,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-15"
+  },
+  {
+   "kaynak": "pypi",
+   "ad": "mcp-sqlite-fm",
+   "aciklama": "SQLite MCP server for schema inspection, sampling and SQL queries, read-only by default",
+   "surum": "0.2.1",
+   "ozet": "SQLite MCP server for schema inspection, sampling and SQL queries, read-only by default",
+   "surum_sayisi": 2,
+   "depo": "https://github.com/Furkan-Muslu/mcp-sqlite/issues",
+   "lisans": "",
+   "adres": "https://pypi.org/project/mcp-sqlite-fm/",
+   "puan": 75,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-15"
+  },
+  {
+   "kaynak": "pypi",
+   "ad": "scitex-live-paper",
+   "aciklama": "Interactive, AI-verifiable live rendering of research manuscripts (provider-neutral evidence states for registered claims). Part of SciTeX.",
+   "surum": "0.5.48",
+   "ozet": "Interactive, AI-verifiable live rendering of research manuscripts (provider-neutral evidence states for registered claims). Part of SciTeX.",
+   "surum_sayisi": 69,
+   "depo": "https://github.com/ywatanabe1989/scitex-live-paper",
+   "lisans": "",
+   "adres": "https://pypi.org/project/scitex-live-paper/",
+   "puan": 90,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-15"
+  },
+  {
+   "kaynak": "pypi",
+   "ad": "search1api",
+   "aciklama": "Official Python client for Search1API",
+   "surum": "0.11.0",
+   "ozet": "Official Python client for Search1API",
+   "surum_sayisi": 13,
+   "depo": "https://github.com/superagents-lab/search1api-python/issues",
+   "lisans": "MIT License\n        \n        Copyright (",
+   "adres": "https://pypi.org/project/search1api/",
+   "puan": 90,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-15"
+  },
   {
    "kaynak": "pypi",
    "ad": "spatialist",
@@ -2267,6 +2342,157 @@
   }
  ],
  "araclar": [
+  {
+   "kaynak": "github",
+   "ad": "liebridunin1973/meshmuse",
+   "aciklama": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+   "yildiz": 1458,
+   "yildiz_hizi": 182.2,
+   "dil": "",
+   "adres": "https://github.com/liebridunin1973/meshmuse",
+   "konular": [
+    "3d-modeling",
+    "ai-3d",
+    "ai-assistant",
+    "automation",
+    "blender",
+    "blender-addon",
+    "blender-extension",
+    "creative-tools",
+    "lighting",
+    "llm",
+    "local-llm",
+    "materials",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "procedural-modeling",
+    "scene-generation",
+    "text-to-3d",
+    "windows"
+   ],
+   "yas_gun": 8,
+   "puan": 90,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-15"
+  },
+  {
+   "kaynak": "github",
+   "ad": "MassLab-SII/WorldAAKit",
+   "aciklama": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robotic control.",
+   "yildiz": 249,
+   "yildiz_hizi": 35.6,
+   "dil": "Python",
+   "adres": "https://github.com/MassLab-SII/WorldAAKit",
+   "konular": [
+    "ai",
+    "benchmark",
+    "embodied-ai",
+    "evaluation",
+    "evaluation-framework",
+    "robotics",
+    "video-generation",
+    "vision-language-model",
+    "world-model"
+   ],
+   "yas_gun": 7,
+   "puan": 90,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-15"
+  },
+  {
+   "kaynak": "github",
+   "ad": "sherwinvishesh/Intelligent-Model-Router",
+   "aciklama": "Stop paying top-model prices for easy prompts. A free, open-source router scores every prompt on your machine and sends it to the cheapest model that can do it. Up to 76% less.",
+   "yildiz": 802,
+   "yildiz_hizi": 42.2,
+   "dil": "Python",
+   "adres": "https://github.com/sherwinvishesh/Intelligent-Model-Router",
+   "konular": [
+    "ai",
+    "ai-agents",
+    "anthropic",
+    "claude",
+    "claude-code",
+    "cost-optimization",
+    "developer-tools",
+    "llm",
+    "llm-router",
+    "llmops",
+    "model-routing",
+    "modernbert",
+    "openai",
+    "prompt-classification",
+    "python"
+   ],
+   "yas_gun": 19,
+   "puan": 90,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-15"
+  },
+  {
+   "kaynak": "github",
+   "ad": "51bodila/awesome-chatgpt-trading",
+   "aciklama": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+   "yildiz": 1091,
+   "yildiz_hizi": 363.7,
+   "dil": "Python",
+   "adres": "https://github.com/51bodila/awesome-chatgpt-trading",
+   "konular": [
+    "ai-trading",
+    "algorithmic-trading",
+    "alpaca",
+    "backtesting",
+    "chatgpt",
+    "codex",
+    "learn-trading",
+    "llm",
+    "multi-agent",
+    "openai",
+    "paper-trading",
+    "python",
+    "quant-trading",
+    "quantitative-finance",
+    "trading-agents",
+    "trading-bot"
+   ],
+   "yas_gun": 3,
+   "puan": 100,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-15"
+  },
+  {
+   "kaynak": "github",
+   "ad": "walidboulanouar/freefall",
+   "aciklama": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+   "yildiz": 1095,
+   "yildiz_hizi": 1095.0,
+   "dil": "Python",
+   "adres": "https://github.com/walidboulanouar/freefall",
+   "konular": [
+    "ai-agent",
+    "claude",
+    "computer-use",
+    "gemini",
+    "llm",
+    "macos",
+    "mcp",
+    "open-source",
+    "openai",
+    "swift",
+    "swiftui",
+    "voice-assistant"
+   ],
+   "yas_gun": 1,
+   "puan": 100,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-15"
+  },
   {
    "kaynak": "github",
    "ad": "d3xvn/pawn",
@@ -6336,6 +6562,10 @@
   }
  ],
  "gunluk": [
+  {
+   "tarih": "2026-12-15",
+   "ozet": "5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor"
+  },
   {
    "tarih": "2026-12-11",
    "ozet": "5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor"
