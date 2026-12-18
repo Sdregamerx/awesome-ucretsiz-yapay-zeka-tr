@@ -1,6 +1,6 @@
 # Ücretsiz Yapay Zeka API'leri, Python Kütüphaneleri ve Otomasyon Araçları
 
-![son güncelleme](https://img.shields.io/badge/son%20g%C3%BCncelleme-2026-12-15-brightgreen) ![test edilen api](https://img.shields.io/badge/çal%C4%B1%C5%9Fan%20API-8%2F8-blue)
+![son güncelleme](https://img.shields.io/badge/son%20g%C3%BCncelleme-2026-12-18-brightgreen) ![test edilen api](https://img.shields.io/badge/çal%C4%B1%C5%9Fan%20API-8%2F8-blue)
 
 Kredi kartı istemeyen yapay zeka servisleri, yeni çıkan Python kütüphaneleri ve açık kaynak otomasyon araçları. Türkçe.
 
@@ -20,14 +20,14 @@ Kredi kartı istemeden kullanabildiğin servisler. Durum sütunu her güncelleme
 
 | Servis | Ne veriyor | Kart ister mi | Durum | Son test |
 |---|---|---|---|---|
-| [Groq](https://api.groq.com) | LLM ve Whisper konuşma tanıma | hayır | ✅ çalışıyor | 2026-12-15 |
-| [Openverse](https://openverse.org) | telifsiz görsel arama | hayır | ✅ çalışıyor | 2026-12-15 |
-| [Pollinations](https://pollinations.ai) | metinden görsel üretme | hayır | ✅ çalışıyor | 2026-12-15 |
-| [PyPI JSON](https://pypi.org) | paket bilgisi | hayır | ✅ çalışıyor | 2026-12-15 |
-| [Wikimedia REST](https://wikimedia.org) | ansiklopedi ve görsel | hayır | ✅ çalışıyor | 2026-12-15 |
-| [Frankfurter](https://frankfurter.dev) | döviz kuru | hayır | ✅ çalışıyor | 2026-12-15 |
-| [Open-Meteo](https://open-meteo.com) | hava durumu | hayır | ✅ çalışıyor | 2026-12-15 |
-| [CoinGecko](https://coingecko.com) | kripto fiyat | hayır | ✅ çalışıyor | 2026-12-15 |
+| [Groq](https://api.groq.com) | LLM ve Whisper konuşma tanıma | hayır | ✅ çalışıyor | 2026-12-18 |
+| [Openverse](https://openverse.org) | telifsiz görsel arama | hayır | ✅ çalışıyor | 2026-12-18 |
+| [Pollinations](https://pollinations.ai) | metinden görsel üretme | hayır | ✅ çalışıyor | 2026-12-18 |
+| [PyPI JSON](https://pypi.org) | paket bilgisi | hayır | ✅ çalışıyor | 2026-12-18 |
+| [Wikimedia REST](https://wikimedia.org) | ansiklopedi ve görsel | hayır | ✅ çalışıyor | 2026-12-18 |
+| [Frankfurter](https://frankfurter.dev) | döviz kuru | hayır | ✅ çalışıyor | 2026-12-18 |
+| [Open-Meteo](https://open-meteo.com) | hava durumu | hayır | ✅ çalışıyor | 2026-12-18 |
+| [CoinGecko](https://coingecko.com) | kripto fiyat | hayır | ✅ çalışıyor | 2026-12-18 |
 
 ## Yeni Python kütüphaneleri
 
@@ -35,6 +35,11 @@ PyPI'da yeni yayınlanan, puanlamayı geçen paketler. Puan; sürüm sayısı, k
 
 | Paket | Sürüm | Ne işe yarar | Puan | Eklendi |
 |---|---|---|---|---|
+| [plattli](https://pypi.org/project/plattli/) | 0.28.0 | Plättli is an opinionated dataformat for logging a series of metrics | 90 | 2026-12-18 |
+| [opik](https://pypi.org/project/opik/) | 2.5.3 | Comet tool for logging and evaluating LLM traces | 90 | 2026-12-18 |
+| [loguru-discord](https://pypi.org/project/loguru-discord/) | 2.2.2 | A lightweight sink for Loguru that forward logs to Discord via the Webhook API. | 90 | 2026-12-18 |
+| [postext](https://pypi.org/project/postext/) | 1.144.0 | Typeset books from Python with Postext: PDF, HTML, EPUB, page images and Word from a .post | 90 | 2026-12-18 |
+| [verimath](https://pypi.org/project/verimath/) | 0.3.0 | Exact mathematical answer verification with domain-aware comparisons and structured diagno | 90 | 2026-12-18 |
 | [anchordoc](https://pypi.org/project/anchordoc/) | 0.11.0 | Structured long-PDF retrieval, cross-page evidence localization, quote verification, and a | 75 | 2026-12-15 |
 | [botsting](https://pypi.org/project/botsting/) | 0.0.7 | Evidence-first security testing for LLM applications: report what was proven, not what loo | 75 | 2026-12-15 |
 | [mcp-sqlite-fm](https://pypi.org/project/mcp-sqlite-fm/) | 0.2.1 | SQLite MCP server for schema inspection, sampling and SQL queries, read-only by default | 75 | 2026-12-15 |
@@ -70,11 +75,6 @@ PyPI'da yeni yayınlanan, puanlamayı geçen paketler. Puan; sürüm sayısı, k
 | [xarray-behave](https://pypi.org/project/xarray-behave/) | 0.37.8 | xarray tools for behavioral data. | 85 | 2026-11-24 |
 | [worktrust](https://pypi.org/project/worktrust/) | 0.11.21 | The WorkTrust CLI, using the same measurement engine as npm | 85 | 2026-11-24 |
 | [finanfut-billing-sdk](https://pypi.org/project/finanfut-billing-sdk/) | 2.29.0 | Python SDK for Finanfut Billing External API | 90 | 2026-11-24 |
-| [ragpick](https://pypi.org/project/ragpick/) | 0.5.0 | Choose, build, evaluate, and run the right RAG architecture — architecture as code. | 90 | 2026-11-20 |
-| [pyjuiz](https://pypi.org/project/pyjuiz/) | 0.3.0 | Python binding interface for JUIZ robot middleware components | 95 | 2026-11-20 |
-| [juiz-cli](https://pypi.org/project/juiz-cli/) | 0.3.0 | JUIZ robot middleware: the juiz command for Python users (no Rust toolchain needed) | 95 | 2026-11-20 |
-| [drawlib](https://pypi.org/project/drawlib/) | 0.3.15 | Pure-Python library for Illustration, Diagrams, Documentation, and Slides as Code (HTML/PD | 95 | 2026-11-20 |
-| [django-queryable-properties](https://pypi.org/project/django-queryable-properties/) | 1.14.0 | Write Django model properties that can be used in database queries. | 95 | 2026-11-20 |
 
 ## Açık kaynak otomasyon araçları
 
@@ -82,6 +82,11 @@ Son 30 günde açılmış, yıldız hızı yüksek depolar. Yıldız hızı gün
 
 | Depo | Ne işe yarar | Yıldız | Yıldız/gün | Eklendi |
 |---|---|---|---|---|
+| [kyegomez/Open-Neon](https://github.com/kyegomez/Open-Neon) | A single-file PyTorch implementation of an open, research-oriented Gemini 4 Neon | 109 | 36.3 | 2026-12-18 |
+| [gogoymh/ontology-anything](https://github.com/gogoymh/ontology-anything) | Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, sc | 1211 | 100.9 | 2026-12-18 |
+| [codeWithNitish01/OpenUltron](https://github.com/codeWithNitish01/OpenUltron) | Your own voice AI assistant ("Ultron") for your PC, for $0. It knows your voice  | 1318 | 65.9 | 2026-12-18 |
+| [Gradiated/grad](https://github.com/Gradiated/grad) | Open-source post-training stack for developers. Train, evaluate and ship task-sp | 1438 | 68.5 | 2026-12-18 |
+| [Gradiated/grad](https://github.com/Gradiated/grad) | Open-source post-training stack for developers. Train, evaluate and ship task-sp | 1438 | 68.5 | 2026-12-18 |
 | [liebridunin1973/meshmuse](https://github.com/liebridunin1973/meshmuse) | AI assistant and MCP bridge for Blender: chat with a local or cloud model that b | 1458 | 182.2 | 2026-12-15 |
 | [MassLab-SII/WorldAAKit](https://github.com/MassLab-SII/WorldAAKit) | WorldAA's unified evaluation toolkit for world models, spanning visual understan | 249 | 35.6 | 2026-12-15 |
 | [sherwinvishesh/Intelligent-Model-Router](https://github.com/sherwinvishesh/Intelligent-Model-Router) | Stop paying top-model prices for easy prompts. A free, open-source router scores | 802 | 42.2 | 2026-12-15 |
@@ -117,11 +122,6 @@ Son 30 günde açılmış, yıldız hızı yüksek depolar. Yıldız hızı gün
 | [mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork) | The AI-native engine for teams and their agents. Multi-harness, multi-agent, sel | 7450 | 286.5 | 2026-11-24 |
 | [Fanqi89/dsh-craft-anything](https://github.com/Fanqi89/dsh-craft-anything) | Craft Anything for DeepSeek Harness: mcp__craft__* MCP bridge to the local craft | 444 | 24.7 | 2026-11-24 |
 | [w01fb0ss/PiBot](https://github.com/w01fb0ss/PiBot) | Open-source, local-first AI agent team for your desktop: multi-agent group chats | 531 | 177.0 | 2026-11-24 |
-| [osarhiemenaiyevbosa-cloud/ai-manus](https://github.com/osarhiemenaiyevbosa-cloud/ai-manus) | AI Manus is a general-purpose AI Agent system that supports running various tool | 152 | 11.7 | 2026-11-20 |
-| [Gigachad-byte/ai-manus](https://github.com/Gigachad-byte/ai-manus) | AI Manus is a general-purpose AI Agent system that supports running various tool | 152 | 11.7 | 2026-11-20 |
-| [willsmanuel123-creator/ai-manus](https://github.com/willsmanuel123-creator/ai-manus) | AI Manus is a general-purpose AI Agent system that supports running various tool | 152 | 11.7 | 2026-11-20 |
-| [thecoderrrer/ai-manus](https://github.com/thecoderrrer/ai-manus) | AI Manus is a general-purpose AI Agent system that supports running various tool | 152 | 11.7 | 2026-11-20 |
-| [google-deepmind/robotics-antigravity-plugin](https://github.com/google-deepmind/robotics-antigravity-plugin) | GDM Robotics Skills for agentic robotics workflows across simulation and real ro | 158 | 52.7 | 2026-11-20 |
 
 ## Nasıl katkı verirsin
 
@@ -131,6 +131,7 @@ Listeden düşmesi gereken bir kayıt görürsen de issue aç. Zaten her güncel
 
 ## Değişiklik günlüğü
 
+- **2026-12-18** — 5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor
 - **2026-12-15** — 5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor
 - **2026-12-11** — 5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor
 - **2026-12-08** — 5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor
@@ -142,7 +143,6 @@ Listeden düşmesi gereken bir kayıt görürsen de issue aç. Zaten her güncel
 - **2026-11-17** — 5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor
 - **2026-11-13** — 5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor
 - **2026-11-10** — 5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor
-- **2026-11-06** — 5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor
 
 ---
 
