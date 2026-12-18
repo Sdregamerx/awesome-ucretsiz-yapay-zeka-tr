@@ -8,7 +8,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 401,
-   "son_test": "2026-12-15",
+   "son_test": "2026-12-18",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -19,7 +19,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-12-15",
+   "son_test": "2026-12-18",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -30,7 +30,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-12-15",
+   "son_test": "2026-12-18",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -41,7 +41,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-12-15",
+   "son_test": "2026-12-18",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -52,7 +52,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-12-15",
+   "son_test": "2026-12-18",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -63,7 +63,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-12-15",
+   "son_test": "2026-12-18",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -74,7 +74,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-12-15",
+   "son_test": "2026-12-18",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -85,11 +85,86 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-12-15",
+   "son_test": "2026-12-18",
    "ilk_eklendi": "2026-09-09"
   }
  ],
  "kutuphaneler": [
+  {
+   "kaynak": "pypi",
+   "ad": "plattli",
+   "aciklama": "Plättli is an opinionated dataformat for logging a series of metrics",
+   "surum": "0.28.0",
+   "ozet": "Plättli is an opinionated dataformat for logging a series of metrics",
+   "surum_sayisi": 48,
+   "depo": "https://github.com/lucasb-eyer/plattli/blob/main/CHANGELOG.md",
+   "lisans": "",
+   "adres": "https://pypi.org/project/plattli/",
+   "puan": 90,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-18"
+  },
+  {
+   "kaynak": "pypi",
+   "ad": "opik",
+   "aciklama": "Comet tool for logging and evaluating LLM traces",
+   "surum": "2.5.3",
+   "ozet": "Comet tool for logging and evaluating LLM traces",
+   "surum_sayisi": 737,
+   "depo": "https://github.com/comet-ml/opik",
+   "lisans": "Apache 2.0 License",
+   "adres": "https://pypi.org/project/opik/",
+   "puan": 90,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-18"
+  },
+  {
+   "kaynak": "pypi",
+   "ad": "loguru-discord",
+   "aciklama": "A lightweight sink for Loguru that forward logs to Discord via the Webhook API.",
+   "surum": "2.2.2",
+   "ozet": "A lightweight sink for Loguru that forward logs to Discord via the Webhook API.",
+   "surum_sayisi": 18,
+   "depo": "https://github.com/EthanC/Loguru-Discord/releases",
+   "lisans": "",
+   "adres": "https://pypi.org/project/loguru-discord/",
+   "puan": 90,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-18"
+  },
+  {
+   "kaynak": "pypi",
+   "ad": "postext",
+   "aciklama": "Typeset books from Python with Postext: PDF, HTML, EPUB, page images and Word from a .postext book or Markdown, through the self-contained postext command line.",
+   "surum": "1.144.0",
+   "ozet": "Typeset books from Python with Postext: PDF, HTML, EPUB, page images and Word from a .postext book or Markdown, through the self-contained postext command line.",
+   "surum_sayisi": 174,
+   "depo": "https://github.com/drnachio/postext/issues",
+   "lisans": "",
+   "adres": "https://pypi.org/project/postext/",
+   "puan": 90,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-18"
+  },
+  {
+   "kaynak": "pypi",
+   "ad": "verimath",
+   "aciklama": "Exact mathematical answer verification with domain-aware comparisons and structured diagnostics",
+   "surum": "0.3.0",
+   "ozet": "Exact mathematical answer verification with domain-aware comparisons and structured diagnostics",
+   "surum_sayisi": 5,
+   "depo": "https://github.com/hsreika/VeriMath/issues",
+   "lisans": "",
+   "adres": "https://pypi.org/project/verimath/",
+   "puan": 90,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-18"
+  },
   {
    "kaynak": "pypi",
    "ad": "anchordoc",
@@ -2342,6 +2417,143 @@
   }
  ],
  "araclar": [
+  {
+   "kaynak": "github",
+   "ad": "kyegomez/Open-Neon",
+   "aciklama": "A single-file PyTorch implementation of an open, research-oriented Gemini 4 Neon-inspired architecture, combining a Sparse Mixture-of-Experts backbone with Gemma 4's hybrid attention",
+   "yildiz": 109,
+   "yildiz_hizi": 36.3,
+   "dil": "Python",
+   "adres": "https://github.com/kyegomez/Open-Neon",
+   "konular": [
+    "ai",
+    "attention",
+    "gemma",
+    "google",
+    "googleai",
+    "ml",
+    "moe",
+    "pytorch",
+    "sparse-moe",
+    "tensorflow",
+    "tensors"
+   ],
+   "yas_gun": 3,
+   "puan": 90,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-18"
+  },
+  {
+   "kaynak": "github",
+   "ad": "gogoymh/ontology-anything",
+   "aciklama": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+   "yildiz": 1211,
+   "yildiz_hizi": 100.9,
+   "dil": "Rust",
+   "adres": "https://github.com/gogoymh/ontology-anything",
+   "konular": [
+    "ai-agents",
+    "entity-extraction",
+    "grpc",
+    "information-extraction",
+    "json-ld",
+    "knowledge-graph",
+    "llm",
+    "mcp",
+    "multimodal",
+    "ontology",
+    "rag",
+    "rust",
+    "yuniverse"
+   ],
+   "yas_gun": 12,
+   "puan": 100,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-18"
+  },
+  {
+   "kaynak": "github",
+   "ad": "codeWithNitish01/OpenUltron",
+   "aciklama": "Your own voice AI assistant (\"Ultron\") for your PC, for $0. It knows your voice and answers only you, not the TV or a stranger. Live neural-orb HUD, offline wake word, free NVIDIA Nemotron/OpenRouter brain, local Ollama fallback. Built on Stanford's OpenJarvis.",
+   "yildiz": 1318,
+   "yildiz_hizi": 65.9,
+   "dil": "Python",
+   "adres": "https://github.com/codeWithNitish01/OpenUltron",
+   "konular": [
+    "ai-assistant",
+    "jarvis",
+    "llm",
+    "local-first",
+    "nemotron",
+    "ollama",
+    "openjarvis",
+    "openrouter",
+    "privacy",
+    "python",
+    "react",
+    "speech-recognition",
+    "ultron",
+    "voice-assistant",
+    "wake-word",
+    "whisper",
+    "windows"
+   ],
+   "yas_gun": 20,
+   "puan": 100,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-18"
+  },
+  {
+   "kaynak": "github",
+   "ad": "Gradiated/grad",
+   "aciklama": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
+   "yildiz": 1438,
+   "yildiz_hizi": 68.5,
+   "dil": "Python",
+   "adres": "https://github.com/Gradiated/grad",
+   "konular": [
+    "ai",
+    "fine-tuning",
+    "llm",
+    "lora",
+    "machine-learning",
+    "mlops",
+    "post-training",
+    "training"
+   ],
+   "yas_gun": 21,
+   "puan": 100,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-18"
+  },
+  {
+   "kaynak": "github",
+   "ad": "Gradiated/grad",
+   "aciklama": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
+   "yildiz": 1438,
+   "yildiz_hizi": 68.5,
+   "dil": "Python",
+   "adres": "https://github.com/Gradiated/grad",
+   "konular": [
+    "ai",
+    "fine-tuning",
+    "llm",
+    "lora",
+    "machine-learning",
+    "mlops",
+    "post-training",
+    "training"
+   ],
+   "yas_gun": 21,
+   "puan": 100,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-18"
+  },
   {
    "kaynak": "github",
    "ad": "liebridunin1973/meshmuse",
@@ -6562,6 +6774,10 @@
   }
  ],
  "gunluk": [
+  {
+   "tarih": "2026-12-18",
+   "ozet": "5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor"
+  },
   {
    "tarih": "2026-12-15",
    "ozet": "5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor"
