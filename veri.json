@@ -8,7 +8,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 401,
-   "son_test": "2026-12-18",
+   "son_test": "2026-12-22",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -19,7 +19,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-12-18",
+   "son_test": "2026-12-22",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -30,7 +30,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-12-18",
+   "son_test": "2026-12-22",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -41,7 +41,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-12-18",
+   "son_test": "2026-12-22",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -52,7 +52,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-12-18",
+   "son_test": "2026-12-22",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -63,7 +63,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-12-18",
+   "son_test": "2026-12-22",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -74,7 +74,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-12-18",
+   "son_test": "2026-12-22",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -85,11 +85,86 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-12-18",
+   "son_test": "2026-12-22",
    "ilk_eklendi": "2026-09-09"
   }
  ],
  "kutuphaneler": [
+  {
+   "kaynak": "pypi",
+   "ad": "facto-rust",
+   "aciklama": "Factor analysis (PCA, CA, MCA, MFA) in Rust, validated against FactoMineR.",
+   "surum": "0.3.0",
+   "ozet": "Factor analysis (PCA, CA, MCA, MFA) in Rust, validated against FactoMineR.",
+   "surum_sayisi": 2,
+   "depo": "https://github.com/HinBenjamin/facto-rs",
+   "lisans": "MIT",
+   "adres": "https://pypi.org/project/facto-rust/",
+   "puan": 80,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-22"
+  },
+  {
+   "kaynak": "pypi",
+   "ad": "earnings-anatomy",
+   "aciklama": "Official Python SDK for the Earnings Anatomy SEC 10-K/10-Q & Income Statement REST API.",
+   "surum": "0.1.1",
+   "ozet": "Official Python SDK for the Earnings Anatomy SEC 10-K/10-Q & Income Statement REST API.",
+   "surum_sayisi": 2,
+   "depo": "https://github.com/earningsanatomy/earnings-anatomy-python",
+   "lisans": "MIT",
+   "adres": "https://pypi.org/project/earnings-anatomy/",
+   "puan": 80,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-22"
+  },
+  {
+   "kaynak": "pypi",
+   "ad": "uber-mcp",
+   "aciklama": "Unofficial MCP server for Uber rides: places, live fares, ride requests behind a confirm step, trip status and history",
+   "surum": "0.10.0",
+   "ozet": "Unofficial MCP server for Uber rides: places, live fares, ride requests behind a confirm step, trip status and history",
+   "surum_sayisi": 25,
+   "depo": "https://github.com/benjamin-di/uber-mcp-server",
+   "lisans": "",
+   "adres": "https://pypi.org/project/uber-mcp/",
+   "puan": 90,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-22"
+  },
+  {
+   "kaynak": "pypi",
+   "ad": "nuv",
+   "aciklama": "Scaffold opinionated uv Python projects",
+   "surum": "0.8.0",
+   "ozet": "Scaffold opinionated uv Python projects",
+   "surum_sayisi": 10,
+   "depo": "https://github.com/stevencarpenter/nuv",
+   "lisans": "MIT",
+   "adres": "https://pypi.org/project/nuv/",
+   "puan": 90,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-22"
+  },
+  {
+   "kaynak": "pypi",
+   "ad": "turbine-tech-assist",
+   "aciklama": "Website for wind turbine technicians: fault codes, spare parts, task lists, a turbine map with tidal access, IO boards, offshore weather and tides, and a library of guides, behind an email login.",
+   "surum": "3.0.0",
+   "ozet": "Website for wind turbine technicians: fault codes, spare parts, task lists, a turbine map with tidal access, IO boards, offshore weather and tides, and a library of guides, behind an email login.",
+   "surum_sayisi": 19,
+   "depo": "https://github.com/Adz1DoubleD/turbine-tech-assist/releases",
+   "lisans": "",
+   "adres": "https://pypi.org/project/turbine-tech-assist/",
+   "puan": 90,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-22"
+  },
   {
    "kaynak": "pypi",
    "ad": "plattli",
@@ -2417,6 +2492,159 @@
   }
  ],
  "araclar": [
+  {
+   "kaynak": "github",
+   "ad": "dreamshiftdev/dreamshift",
+   "aciklama": "Background AI agents with your tools, logins and connectors. They work until done and bring you only what needs you. Self-hosted, any model, web, desktop and phone apps.",
+   "yildiz": 336,
+   "yildiz_hizi": 18.7,
+   "dil": "TypeScript",
+   "adres": "https://github.com/dreamshiftdev/dreamshift",
+   "konular": [
+    "agents",
+    "ai-agent",
+    "ai-agents",
+    "android",
+    "anthropic",
+    "automation",
+    "background-agents",
+    "claude",
+    "claude-code",
+    "codex",
+    "electron",
+    "inbox",
+    "ios",
+    "linux",
+    "llm",
+    "macos",
+    "mcp",
+    "self-hosted",
+    "windows"
+   ],
+   "yas_gun": 18,
+   "puan": 100,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-22"
+  },
+  {
+   "kaynak": "github",
+   "ad": "mehmetdong/prodad-adorage-3",
+   "aciklama": "Prodad Adorage 3; video effects and transitions plugin for the Windows desktop; 4000+ preset effects, transition libraries and multi-layer compositing, timeline keyframing. Video editors and post-production teams.",
+   "yildiz": 391,
+   "yildiz_hizi": 65.2,
+   "dil": "Rust",
+   "adres": "https://github.com/mehmetdong/prodad-adorage-3",
+   "konular": [
+    "adorage",
+    "adorage-3",
+    "automation",
+    "burkarth",
+    "clarissa",
+    "desktop",
+    "developer-tools",
+    "heroglyph",
+    "holger",
+    "install-prodad-mercalli-v5",
+    "prodad-adorage-3-2026",
+    "prodad-adorage-3-desktop",
+    "prodad-adorage-3-tutorial",
+    "prodad-adorage-3-windows",
+    "prodad-adorage-3-windows-11",
+    "prodad-mercalli-v5-setup",
+    "system",
+    "utility",
+    "vitascene",
+    "windows-app"
+   ],
+   "yas_gun": 6,
+   "puan": 100,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-22"
+  },
+  {
+   "kaynak": "github",
+   "ad": "khang99kl/orca",
+   "aciklama": "orca: run a fleet of bots with your own subscription — Claude Code, Codex, Grok and Agy; agent-IDE parallel sessions and terminals, mobile fleet view.",
+   "yildiz": 392,
+   "yildiz_hizi": 130.7,
+   "dil": "Python",
+   "adres": "https://github.com/khang99kl/orca",
+   "konular": [
+    "agent-ide",
+    "ai-agents",
+    "automation",
+    "bot-fleet",
+    "claude-code",
+    "codex",
+    "grok",
+    "orca"
+   ],
+   "yas_gun": 3,
+   "puan": 100,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-22"
+  },
+  {
+   "kaynak": "github",
+   "ad": "chuongmep/bim-skills",
+   "aciklama": "Turned a whole BIM team's know-how into skills for AI agents. Free and open source.",
+   "yildiz": 96,
+   "yildiz_hizi": 19.2,
+   "dil": "Python",
+   "adres": "https://github.com/chuongmep/bim-skills",
+   "konular": [
+    "ai",
+    "ai-agent",
+    "bim",
+    "bim-agent",
+    "bim-skills",
+    "ifc"
+   ],
+   "yas_gun": 5,
+   "puan": 100,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-22"
+  },
+  {
+   "kaynak": "github",
+   "ad": "bharinosha/best-ai-stocks",
+   "aciklama": "Best AI stocks — open-source ranker that scores US AI stocks on growth, profitability, momentum and valuation. No API key.",
+   "yildiz": 198,
+   "yildiz_hizi": 39.6,
+   "dil": "Python",
+   "adres": "https://github.com/bharinosha/best-ai-stocks",
+   "konular": [
+    "ai",
+    "ai-stocks",
+    "best-ai-stocks",
+    "cli",
+    "dow-jones",
+    "equities",
+    "finance",
+    "hang-seng-index",
+    "investing",
+    "nasdaq",
+    "open-source",
+    "python",
+    "quantitative-finance",
+    "sp500",
+    "stock-analysis",
+    "stock-market",
+    "stock-ranker",
+    "stock-screener",
+    "stocks",
+    "us-stocks"
+   ],
+   "yas_gun": 5,
+   "puan": 100,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-22"
+  },
   {
    "kaynak": "github",
    "ad": "kyegomez/Open-Neon",
@@ -6774,6 +7002,10 @@
   }
  ],
  "gunluk": [
+  {
+   "tarih": "2026-12-22",
+   "ozet": "5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor"
+  },
   {
    "tarih": "2026-12-18",
    "ozet": "5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor"
