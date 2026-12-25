@@ -8,7 +8,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 401,
-   "son_test": "2026-12-22",
+   "son_test": "2026-12-25",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -19,7 +19,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-12-22",
+   "son_test": "2026-12-25",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -30,7 +30,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-12-22",
+   "son_test": "2026-12-25",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -41,7 +41,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-12-22",
+   "son_test": "2026-12-25",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -52,7 +52,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-12-22",
+   "son_test": "2026-12-25",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -63,7 +63,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-12-22",
+   "son_test": "2026-12-25",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -74,7 +74,7 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-12-22",
+   "son_test": "2026-12-25",
    "ilk_eklendi": "2026-09-09"
   },
   {
@@ -85,11 +85,86 @@
    "kart": "hayır",
    "calisiyor": true,
    "http": 200,
-   "son_test": "2026-12-22",
+   "son_test": "2026-12-25",
    "ilk_eklendi": "2026-09-09"
   }
  ],
  "kutuphaneler": [
+  {
+   "kaynak": "pypi",
+   "ad": "epw-weather-mcp",
+   "aciklama": "Open-source weather data MCP server for AI agents, built for building energy simulation",
+   "surum": "0.2.1",
+   "ozet": "Open-source weather data MCP server for AI agents, built for building energy simulation",
+   "surum_sayisi": 2,
+   "depo": "https://github.com/kirkzheng01/open-weather-mcp/blob/main/CHANGELOG.md",
+   "lisans": "",
+   "adres": "https://pypi.org/project/epw-weather-mcp/",
+   "puan": 75,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-25"
+  },
+  {
+   "kaynak": "pypi",
+   "ad": "nousergon-lib",
+   "aciklama": "Shared Python utilities for scheduled jobs, AWS and GitHub automation, cost control, retrieval and quantitative finance. The README lists every module.",
+   "surum": "0.124.439",
+   "ozet": "Shared Python utilities for scheduled jobs, AWS and GitHub automation, cost control, retrieval and quantitative finance. The README lists every module.",
+   "surum_sayisi": 509,
+   "depo": "",
+   "lisans": "AGPL-3.0-only",
+   "adres": "https://pypi.org/project/nousergon-lib/",
+   "puan": 80,
+   "gecti": true,
+   "sebep": "kaynak kod deposu yok",
+   "eklendi": "2026-12-25"
+  },
+  {
+   "kaynak": "pypi",
+   "ad": "orange-gualbe-toolbox",
+   "aciklama": "Utilidades visuales de ciencia de datos para Orange Data Mining.",
+   "surum": "0.10.0",
+   "ozet": "Utilidades visuales de ciencia de datos para Orange Data Mining.",
+   "surum_sayisi": 32,
+   "depo": "https://github.com/gualbe/orange_gualbe_toolbox",
+   "lisans": "",
+   "adres": "https://pypi.org/project/orange-gualbe-toolbox/",
+   "puan": 90,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-25"
+  },
+  {
+   "kaynak": "pypi",
+   "ad": "beaconry",
+   "aciklama": "Monitoring notifications that remember what they said and why: alert evaluation, a scrubbed history with evidence, delivery channels, and agent-readable surfaces.",
+   "surum": "0.0.27",
+   "ozet": "Monitoring notifications that remember what they said and why: alert evaluation, a scrubbed history with evidence, delivery channels, and agent-readable surfaces.",
+   "surum_sayisi": 27,
+   "depo": "https://github.com/addaix/beaconry",
+   "lisans": "",
+   "adres": "https://pypi.org/project/beaconry/",
+   "puan": 90,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-25"
+  },
+  {
+   "kaynak": "pypi",
+   "ad": "orcalayer-mcp",
+   "aciklama": "MCP server for the OrcaLayer Polymarket smart money and whale analytics API: win rate, smart money flags, consensus and whale alerts in Claude, Cursor and other MCP clients (stdio or Streamable HTTP)",
+   "surum": "0.5.47",
+   "ozet": "MCP server for the OrcaLayer Polymarket smart money and whale analytics API: win rate, smart money flags, consensus and whale alerts in Claude, Cursor and other MCP clients (stdio or Streamable HTTP)",
+   "surum_sayisi": 56,
+   "depo": "https://github.com/orcalayer/orcalayer-mcp",
+   "lisans": "MIT",
+   "adres": "https://pypi.org/project/orcalayer-mcp/",
+   "puan": 95,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-25"
+  },
   {
    "kaynak": "pypi",
    "ad": "facto-rust",
@@ -2492,6 +2567,157 @@
   }
  ],
  "araclar": [
+  {
+   "kaynak": "github",
+   "ad": "Sudhendra/pretrain-index",
+   "aciklama": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+   "yildiz": 1802,
+   "yildiz_hizi": 360.4,
+   "dil": "TypeScript",
+   "adres": "https://github.com/Sudhendra/pretrain-index",
+   "konular": [
+    "ai-agents",
+    "cloudflare-pages",
+    "foundation-models",
+    "knowledge-base",
+    "llm",
+    "machine-learning",
+    "mcp",
+    "mcp-server",
+    "multimodal",
+    "pretraining"
+   ],
+   "yas_gun": 5,
+   "puan": 100,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-25"
+  },
+  {
+   "kaynak": "github",
+   "ad": "diasartem381/pipedream-mcp",
+   "aciklama": "Pipedream Mcp is a server that connects AI assistants to Pipedream workflows on Windows. Supports workflow triggering, app integrations and event sources, plus custom HTTP requests.",
+   "yildiz": 263,
+   "yildiz_hizi": 131.5,
+   "dil": "Rust",
+   "adres": "https://github.com/diasartem381/pipedream-mcp",
+   "konular": [
+    "api",
+    "automation",
+    "cli",
+    "data-flow",
+    "developer-tools",
+    "event-sourcing",
+    "integration-flow",
+    "ipaas",
+    "n8n",
+    "pipedream",
+    "pipedream-alternative",
+    "pipedream-mcp",
+    "pipedream-mcp-advanced-tutorial",
+    "pipedream-mcp-basics",
+    "pipedream-mcp-for-beginners",
+    "pipedream-mcp-installation-guide",
+    "pipedream-mcp-review",
+    "pipedream-mcp-system-requirements",
+    "pipedream-mcp-tutorial",
+    "serverless"
+   ],
+   "yas_gun": 2,
+   "puan": 100,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-25"
+  },
+  {
+   "kaynak": "github",
+   "ad": "Mars-CRM-Agent/OpenSkydive",
+   "aciklama": "Background MCP computer use for any AI agent on macOS (available) and Windows (available). Independent, not affiliated with OpenAI.",
+   "yildiz": 347,
+   "yildiz_hizi": 38.6,
+   "dil": "JavaScript",
+   "adres": "https://github.com/Mars-CRM-Agent/OpenSkydive",
+   "konular": [
+    "ai-agents",
+    "automation",
+    "claude-code",
+    "computer-use",
+    "macos",
+    "mcp",
+    "mcp-server",
+    "windows"
+   ],
+   "yas_gun": 9,
+   "puan": 100,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-25"
+  },
+  {
+   "kaynak": "github",
+   "ad": "bear-craft-node/b-r-automation-studio",
+   "aciklama": "B&R Automation Studio is an engineering environment used to program and configure B&R industrial controllers, drives, and HMI panels on Windows.",
+   "yildiz": 398,
+   "yildiz_hizi": 33.2,
+   "dil": "Rust",
+   "adres": "https://github.com/bear-craft-node/b-r-automation-studio",
+   "konular": [
+    "android",
+    "automation",
+    "b-r-automation",
+    "b-r-automation-2026",
+    "b-r-automation-basics",
+    "b-r-automation-course",
+    "b-r-automation-desktop",
+    "b-r-automation-guide",
+    "b-r-automation-install",
+    "b-r-automation-pc",
+    "b-r-automation-plugin",
+    "b-r-automation-pro",
+    "b-r-automation-review",
+    "b-r-automation-setup",
+    "b-r-automation-tutorial",
+    "b-r-automation-windows",
+    "b-r-automation-windows-11",
+    "beginner-b-r-automation",
+    "selenium",
+    "studio"
+   ],
+   "yas_gun": 12,
+   "puan": 100,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-25"
+  },
+  {
+   "kaynak": "github",
+   "ad": "aels/redcat",
+   "aciklama": "Hypothesis-driven red-team plugin for AI agents, with deterministic routing, evidence gates, and a curated security-skill library. For authorized security testing only.",
+   "yildiz": 377,
+   "yildiz_hizi": 16.4,
+   "dil": "Python",
+   "adres": "https://github.com/aels/redcat",
+   "konular": [
+    "ai",
+    "bug-bounty",
+    "claude-code",
+    "claude-code-plugin",
+    "cybersecurity",
+    "hacking",
+    "hermes-plugin",
+    "opencode-plugin",
+    "opencode-skills",
+    "penetration-testing",
+    "pentest",
+    "pentesting",
+    "red-team"
+   ],
+   "yas_gun": 23,
+   "puan": 100,
+   "gecti": true,
+   "sebep": "",
+   "eklendi": "2026-12-25"
+  },
   {
    "kaynak": "github",
    "ad": "dreamshiftdev/dreamshift",
@@ -7002,6 +7228,10 @@
   }
  ],
  "gunluk": [
+  {
+   "tarih": "2026-12-25",
+   "ozet": "5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor"
+  },
   {
    "tarih": "2026-12-22",
    "ozet": "5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor"
