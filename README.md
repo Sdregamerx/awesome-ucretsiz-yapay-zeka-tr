@@ -1,6 +1,6 @@
 # Ücretsiz Yapay Zeka API'leri, Python Kütüphaneleri ve Otomasyon Araçları
 
-![son güncelleme](https://img.shields.io/badge/son%20g%C3%BCncelleme-2026-12-22-brightgreen) ![test edilen api](https://img.shields.io/badge/çal%C4%B1%C5%9Fan%20API-8%2F8-blue)
+![son güncelleme](https://img.shields.io/badge/son%20g%C3%BCncelleme-2026-12-25-brightgreen) ![test edilen api](https://img.shields.io/badge/çal%C4%B1%C5%9Fan%20API-8%2F8-blue)
 
 Kredi kartı istemeyen yapay zeka servisleri, yeni çıkan Python kütüphaneleri ve açık kaynak otomasyon araçları. Türkçe.
 
@@ -20,14 +20,14 @@ Kredi kartı istemeden kullanabildiğin servisler. Durum sütunu her güncelleme
 
 | Servis | Ne veriyor | Kart ister mi | Durum | Son test |
 |---|---|---|---|---|
-| [Groq](https://api.groq.com) | LLM ve Whisper konuşma tanıma | hayır | ✅ çalışıyor | 2026-12-22 |
-| [Openverse](https://openverse.org) | telifsiz görsel arama | hayır | ✅ çalışıyor | 2026-12-22 |
-| [Pollinations](https://pollinations.ai) | metinden görsel üretme | hayır | ✅ çalışıyor | 2026-12-22 |
-| [PyPI JSON](https://pypi.org) | paket bilgisi | hayır | ✅ çalışıyor | 2026-12-22 |
-| [Wikimedia REST](https://wikimedia.org) | ansiklopedi ve görsel | hayır | ✅ çalışıyor | 2026-12-22 |
-| [Frankfurter](https://frankfurter.dev) | döviz kuru | hayır | ✅ çalışıyor | 2026-12-22 |
-| [Open-Meteo](https://open-meteo.com) | hava durumu | hayır | ✅ çalışıyor | 2026-12-22 |
-| [CoinGecko](https://coingecko.com) | kripto fiyat | hayır | ✅ çalışıyor | 2026-12-22 |
+| [Groq](https://api.groq.com) | LLM ve Whisper konuşma tanıma | hayır | ✅ çalışıyor | 2026-12-25 |
+| [Openverse](https://openverse.org) | telifsiz görsel arama | hayır | ✅ çalışıyor | 2026-12-25 |
+| [Pollinations](https://pollinations.ai) | metinden görsel üretme | hayır | ✅ çalışıyor | 2026-12-25 |
+| [PyPI JSON](https://pypi.org) | paket bilgisi | hayır | ✅ çalışıyor | 2026-12-25 |
+| [Wikimedia REST](https://wikimedia.org) | ansiklopedi ve görsel | hayır | ✅ çalışıyor | 2026-12-25 |
+| [Frankfurter](https://frankfurter.dev) | döviz kuru | hayır | ✅ çalışıyor | 2026-12-25 |
+| [Open-Meteo](https://open-meteo.com) | hava durumu | hayır | ✅ çalışıyor | 2026-12-25 |
+| [CoinGecko](https://coingecko.com) | kripto fiyat | hayır | ✅ çalışıyor | 2026-12-25 |
 
 ## Yeni Python kütüphaneleri
 
@@ -35,6 +35,11 @@ PyPI'da yeni yayınlanan, puanlamayı geçen paketler. Puan; sürüm sayısı, k
 
 | Paket | Sürüm | Ne işe yarar | Puan | Eklendi |
 |---|---|---|---|---|
+| [epw-weather-mcp](https://pypi.org/project/epw-weather-mcp/) | 0.2.1 | Open-source weather data MCP server for AI agents, built for building energy simulation | 75 | 2026-12-25 |
+| [nousergon-lib](https://pypi.org/project/nousergon-lib/) | 0.124.439 | Shared Python utilities for scheduled jobs, AWS and GitHub automation, cost control, retri | 80 | 2026-12-25 |
+| [orange-gualbe-toolbox](https://pypi.org/project/orange-gualbe-toolbox/) | 0.10.0 | Utilidades visuales de ciencia de datos para Orange Data Mining. | 90 | 2026-12-25 |
+| [beaconry](https://pypi.org/project/beaconry/) | 0.0.27 | Monitoring notifications that remember what they said and why: alert evaluation, a scrubbe | 90 | 2026-12-25 |
+| [orcalayer-mcp](https://pypi.org/project/orcalayer-mcp/) | 0.5.47 | MCP server for the OrcaLayer Polymarket smart money and whale analytics API: win rate, sma | 95 | 2026-12-25 |
 | [facto-rust](https://pypi.org/project/facto-rust/) | 0.3.0 | Factor analysis (PCA, CA, MCA, MFA) in Rust, validated against FactoMineR. | 80 | 2026-12-22 |
 | [earnings-anatomy](https://pypi.org/project/earnings-anatomy/) | 0.1.1 | Official Python SDK for the Earnings Anatomy SEC 10-K/10-Q & Income Statement REST API. | 80 | 2026-12-22 |
 | [uber-mcp](https://pypi.org/project/uber-mcp/) | 0.10.0 | Unofficial MCP server for Uber rides: places, live fares, ride requests behind a confirm s | 90 | 2026-12-22 |
@@ -70,11 +75,6 @@ PyPI'da yeni yayınlanan, puanlamayı geçen paketler. Puan; sürüm sayısı, k
 | [agent-learning-kit](https://pypi.org/project/agent-learning-kit/) | 0.3.8 | Unified Future AGI SDK for agent learning workflows. | 90 | 2026-12-01 |
 | [odoo-addon-fs-storage](https://pypi.org/project/odoo-addon-fs-storage/) | 19.0.1.1.3.5 | Implement the concept of Storage with amazon S3, sftp... | 90 | 2026-12-01 |
 | [axor-backend](https://pypi.org/project/axor-backend/) | 0.7.13 | FastAPI backend: trace ingest, control plane (SSE+POST), replay and provenance API. | 95 | 2026-12-01 |
-| [gridding-py](https://pypi.org/project/gridding-py/) | 1.1.1 | Build geographical grids | 70 | 2026-11-27 |
-| [naturgy-cli](https://pypi.org/project/naturgy-cli/) | 0.1.1 | JSON-first CLI for your own Naturgy España (Omega) account | 70 | 2026-11-27 |
-| [jetstan-ev-software](https://pypi.org/project/jetstan-ev-software/) | 0.1.22 | The vehicle software payload for Jetstan electric vehicles - independently versioned from  | 75 | 2026-11-27 |
-| [headline-antidote](https://pypi.org/project/headline-antidote/) | 0.1.1 | Checks that the news headline an LLM reads is the text a human reader sees: homoglyphs, hi | 75 | 2026-11-27 |
-| [easyship-mcp](https://pypi.org/project/easyship-mcp/) | 0.6.9 | MCP server for Easyship — get shipping rates and track shipments | 90 | 2026-11-27 |
 
 ## Açık kaynak otomasyon araçları
 
@@ -82,6 +82,11 @@ Son 30 günde açılmış, yıldız hızı yüksek depolar. Yıldız hızı gün
 
 | Depo | Ne işe yarar | Yıldız | Yıldız/gün | Eklendi |
 |---|---|---|---|---|
+| [Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index) | Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, | 1802 | 360.4 | 2026-12-25 |
+| [diasartem381/pipedream-mcp](https://github.com/diasartem381/pipedream-mcp) | Pipedream Mcp is a server that connects AI assistants to Pipedream workflows on  | 263 | 131.5 | 2026-12-25 |
+| [Mars-CRM-Agent/OpenSkydive](https://github.com/Mars-CRM-Agent/OpenSkydive) | Background MCP computer use for any AI agent on macOS (available) and Windows (a | 347 | 38.6 | 2026-12-25 |
+| [bear-craft-node/b-r-automation-studio](https://github.com/bear-craft-node/b-r-automation-studio) | B&R Automation Studio is an engineering environment used to program and configur | 398 | 33.2 | 2026-12-25 |
+| [aels/redcat](https://github.com/aels/redcat) | Hypothesis-driven red-team plugin for AI agents, with deterministic routing, evi | 377 | 16.4 | 2026-12-25 |
 | [dreamshiftdev/dreamshift](https://github.com/dreamshiftdev/dreamshift) | Background AI agents with your tools, logins and connectors. They work until don | 336 | 18.7 | 2026-12-22 |
 | [mehmetdong/prodad-adorage-3](https://github.com/mehmetdong/prodad-adorage-3) | Prodad Adorage 3; video effects and transitions plugin for the Windows desktop;  | 391 | 65.2 | 2026-12-22 |
 | [khang99kl/orca](https://github.com/khang99kl/orca) | orca: run a fleet of bots with your own subscription — Claude Code, Codex, Grok  | 392 | 130.7 | 2026-12-22 |
@@ -117,11 +122,6 @@ Son 30 günde açılmış, yıldız hızı yüksek depolar. Yıldız hızı gün
 | [Kirkh805/roop-unleashed-local-ai-x64](https://github.com/Kirkh805/roop-unleashed-local-ai-x64) | Roop Unleashed, Roop Unleashed Windows x64 Portable, Roop Unleashed Local AI Web | 245 | 245.0 | 2026-12-01 |
 | [herongcc/kohya-ss-gui-local-ai-win64](https://github.com/herongcc/kohya-ss-gui-local-ai-win64) | Kohya SS GUI, Kohya SS GUI Windows x64 Portable, Kohya SS GUI Local AI WebUI FP8 | 254 | 254.0 | 2026-12-01 |
 | [drawbridgeoasis19/gpt-sovits-local-ai-x64](https://github.com/drawbridgeoasis19/gpt-sovits-local-ai-x64) | GPT-SoVITS, GPT-SoVITS Download Free Windows x64, GPT-SoVITS Pro Portable Setup  | 297 | 297.0 | 2026-12-01 |
-| [swipt-automation/swipt](https://github.com/swipt-automation/swipt) | The universal iOS automation platform | 595 | 20.5 | 2026-11-27 |
-| [Dodaios/ste80-humanizer](https://github.com/Dodaios/ste80-humanizer) | STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the  | 1163 | 68.4 | 2026-11-27 |
-| [opensetlabs/openset-llm](https://github.com/opensetlabs/openset-llm) | Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible s | 1946 | 149.7 | 2026-11-27 |
-| [Basil0879/steam-game-idler](https://github.com/Basil0879/steam-game-idler) | Free Steam idler for trading card farming, achievement management, playtime boos | 681 | 227.0 | 2026-11-27 |
-| [opensetlabs/openset-llm](https://github.com/opensetlabs/openset-llm) | Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible s | 1946 | 149.7 | 2026-11-27 |
 
 ## Nasıl katkı verirsin
 
@@ -131,6 +131,7 @@ Listeden düşmesi gereken bir kayıt görürsen de issue aç. Zaten her güncel
 
 ## Değişiklik günlüğü
 
+- **2026-12-25** — 5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor
 - **2026-12-22** — 5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor
 - **2026-12-18** — 5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor
 - **2026-12-15** — 5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor
@@ -142,7 +143,6 @@ Listeden düşmesi gereken bir kayıt görürsen de issue aç. Zaten her güncel
 - **2026-11-24** — 5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor
 - **2026-11-20** — 5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor
 - **2026-11-17** — 5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor
-- **2026-11-13** — 5 kütüphane, 5 araç eklendi; 8/8 API çalışıyor
 
 ---
 
